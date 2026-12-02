@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>מפגש 1 - ועדת ההוראה, הפקולטה למדעי הרוח והחברה, הקריה האקדמית אונו</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@500;700;900&family=Heebo:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* ================= THEME =================
+   Direction 5, "שילוב מתווך": Ono lime + Tom red, with cream and sage between them.
+   To switch to another direction from the sketches page, replace ONLY this block. */
+:root{
+  --paper:#FBF5E6; --ink:#3F3B36; --muted:#77736B;
+  --band:#B5CC20; --band-ink:#2E2C28;
+  --pop:#AF242A;
+  --card:#E6EADC; --card-line:#C9D0BB; --sage:#B7C2A9; --cream:#FDBF68;
+  --tile:#FFFFFF; --plate:#FFFFFF;
+  --sep:#E9EDE0;                             /* calm sage for separator slides (Tom, 3.12.2026: no lime background) */
+  --fh:'Frank Ruhl Libre',serif; --fb:'Heebo',Arial,sans-serif; --hw:700;
+}
+
+/* ================= LOOK ================= */
+h1{font-family:var(--fh);font-weight:var(--hw);font-size:86px;line-height:1.2;color:var(--ink)}
+h2{font-family:var(--fh);font-weight:var(--hw);font-size:54px;line-height:1.2;margin-bottom:20px;color:var(--ink)}
+p,li{font-size:29px;line-height:1.5;font-weight:400}
+.lead{font-size:33px;line-height:1.45}
+.huge{font-family:var(--fh);font-size:58px;line-height:1.28;font-weight:var(--hw)}
+.dim{color:var(--muted)}
+.r{color:var(--pop);font-weight:700}
+.kicker{align-self:flex-start;background:var(--band);color:var(--band-ink);font-weight:700;font-size:21px;padding:5px 22px;border-radius:30px;margin-bottom:16px}
+.en{direction:ltr;unicode-bidi:isolate}
+.card{background:var(--card);border:2px solid var(--card-line);border-radius:18px;padding:22px 28px}
+.note{background:#fff;border-right:9px solid var(--pop);border-radius:12px;padding:20px 28px;font-size:31px;line-height:1.5;box-shadow:0 3px 12px rgba(0,0,0,.08)}
+.btn{display:inline-block;background:var(--ink);color:#fff;font-family:var(--fb);font-size:28px;font-weight:700;border:0;border-radius:40px;padding:14px 38px;text-decoration:none;cursor:pointer}
+.btn:hover{background:var(--pop)}
+.n{flex:none;width:48px;height:48px;border-radius:50%;background:var(--band);color:var(--band-ink);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:25px}
+
+/* title */
+.slide.title{justify-content:center;padding:130px 80px 50px}
+.t-logos{position:absolute;top:36px;right:56px;left:56px;display:flex;justify-content:space-between;align-items:center}
+.plate{background:var(--plate);border-radius:14px;padding:10px 18px;display:flex;align-items:center;box-shadow:0 2px 8px rgba(0,0,0,.10)}
+.plate img{height:84px;display:block}
+.t-kicker{font-size:31px;color:var(--muted);font-weight:500;margin-bottom:14px;position:relative;z-index:2}
+.title h1{position:relative;z-index:2}
+.title h1 .hl{background:var(--band);color:var(--band-ink);padding:0 18px;border-radius:10px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.t-meta{margin-top:32px;font-size:33px;font-weight:600;position:relative;z-index:2}
+.t-meta span{color:var(--muted);font-weight:400}
+.deco{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+.deco-c{position:absolute;left:-130px;bottom:-190px;width:470px;height:470px;border-radius:50%;background:var(--cream)}
+.deco-s{position:absolute;left:270px;bottom:120px;width:84px;height:84px;border:11px solid var(--sage);transform:rotate(24deg)}
+.deco-d{position:absolute;left:392px;bottom:62px;width:40px;height:40px;background:var(--pop);transform:rotate(-14deg)}
+
+/* self introduction - no portrait of Tom (his ruling, 3.12.2026) */
+.slide.bio{padding:30px 54px 26px}
+.b-head{display:flex;align-items:baseline;gap:22px;margin-bottom:14px}
+.b-name{font-family:var(--fh);font-weight:var(--hw);font-size:60px;line-height:1.1}
+.b-tag{font-size:30px;color:var(--muted)}
+.b-path{flex:1;min-height:0;display:flex;flex-direction:column;justify-content:space-between}
+.b-lane{display:flex;align-items:stretch;gap:26px}
+.lab{flex:0 0 244px;display:flex;align-items:center;justify-content:center;text-align:center;font-family:var(--fh);font-size:31px;font-weight:700;line-height:1.3;border-radius:22px;padding:12px}
+.lab-edu{background:var(--card);border:2px solid var(--card-line)}
+.lab-ai{background:var(--band);color:var(--band-ink)}
+.b-row{flex:1;display:flex;align-items:flex-end;justify-content:space-around;gap:18px}
+.st{display:flex;flex-direction:column;align-items:center;gap:6px}
+.tile{background:var(--tile);border-radius:16px;padding:9px;display:flex;align-items:center;justify-content:center;box-shadow:0 3px 12px rgba(0,0,0,.16);overflow:hidden}
+.tile img{max-width:100%;max-height:100%;object-fit:contain;display:block;border-radius:8px}
+.cap{font-size:25px;font-weight:600;line-height:1.15}
+.b-pivot{display:flex;align-items:center;gap:16px}
+.pv-line{flex:1;height:4px;background:var(--card-line);border-radius:4px}
+.pv-chip{display:flex;align-items:baseline;gap:12px;font-size:24px}
+.pv-chip b{font-family:var(--fh);font-size:38px;font-weight:900;color:var(--pop)}
+
+/* round of introductions */
+.round{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:20px;flex:1;min-height:0;align-content:center}
+.rc{background:#fff;border:2px solid var(--card-line);border-radius:16px;padding:16px 22px;font-size:32px;font-weight:600;display:flex;align-items:center;gap:16px;line-height:1.3}
+.rc.wide{grid-column:1/-1}
+.chips{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:8px;font-size:25px;font-weight:500}
+.chips span{background:var(--card);border-radius:30px;padding:3px 18px}
+.chips em{font-style:normal;color:var(--muted)}
+
+/* three-stage timeline */
+.tl3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;flex:1;min-height:0;align-items:stretch;margin-top:6px}
+.tl3 .stg{background:#fff;border:2px solid var(--card-line);border-radius:18px;padding:24px 26px;display:flex;flex-direction:column}
+.tl3 .yr{font-family:var(--fh);font-size:84px;font-weight:900;color:var(--muted);line-height:1}
+.tl3 h4{font-size:38px;font-weight:800;margin:16px 0 12px;line-height:1.25}
+.tl3 p{font-size:30px;line-height:1.45}
+.tl3 .stg.now{background:var(--band);border-color:var(--band);color:var(--band-ink)}
+.tl3 .stg.now .yr{color:var(--band-ink)}
+
+/* separators with the agenda component */
+.slide.sep{background:var(--sep);color:var(--ink);justify-content:center;padding:60px 90px}
+.slide.sep h2{font-size:70px;color:var(--ink);margin-bottom:8px}
+.slide.sep h2:after{content:"";display:block;width:110px;height:8px;border-radius:4px;background:var(--band);margin-top:16px;margin-bottom:22px}
+.agenda{display:flex;flex-direction:column;gap:12px}
+.agenda .it{display:flex;align-items:center;gap:18px;font-size:34px;opacity:.5}
+.agenda .it.act{opacity:1;font-weight:800}
+.agenda .it.act:after{content:"";width:16px;height:16px;background:var(--pop);transform:rotate(24deg);border-radius:2px;margin-right:6px}
+.agenda .it .num{font-family:var(--fh);font-weight:900;font-size:26px;min-width:40px}
+.sep .deco-c{background:var(--paper);opacity:1}
+.sep .deco-s{border-color:var(--sage);opacity:1}
+.sep-q{margin-top:30px;background:#fff;border-radius:16px;padding:18px 28px;font-size:36px;font-weight:700;align-self:flex-start;position:relative;z-index:2}
+
+/* questions */
+.slide.q{justify-content:center}
+.slide.q h2{font-size:62px;line-height:1.24;margin-bottom:26px}
+.q-chips{display:flex;gap:18px;margin:18px 0 20px}
+.q-chips span{flex:1;background:var(--card);border:2px solid var(--card-line);border-radius:16px;padding:20px;font-size:36px;font-weight:700;text-align:center}
+
+/* two motivations */
+.mot{flex:1;min-height:0;display:flex;gap:40px;align-items:stretch}
+.mot .col{flex:1;display:flex;flex-direction:column;gap:20px}
+.mot .card{flex:1;display:flex;flex-direction:column;justify-content:center}
+.mot .card h4{font-family:var(--fh);font-size:40px;font-weight:var(--hw);margin-bottom:6px}
+.mot .card.alt{background:#fff}
+.mot .say{flex:1.1;display:flex;flex-direction:column;justify-content:center;gap:22px}
+.rule{width:80px;height:6px;background:var(--band);border-radius:3px}
+
+/* the exercise */
+.ex{flex:1;min-height:0;display:flex;gap:30px;align-items:center}
+.ex .steps{flex:1;display:flex;flex-direction:column;gap:16px}
+.ex .step{background:#fff;border:2px solid var(--card-line);border-radius:16px;padding:24px 24px;display:flex;align-items:center;gap:18px}
+.ex .step p{font-size:32px;line-height:1.4}
+.ex .qr{flex:0 0 300px;background:#fff;border-radius:20px;padding:18px;text-align:center;box-shadow:0 3px 14px rgba(0,0,0,.12)}
+.ex .qr img{width:100%;display:block}
+.ex .qr b{display:block;font-size:28px;margin-top:8px}
+
+/* discussion list */
+ul.qs{list-style:none;display:flex;flex-direction:column;gap:18px;flex:1;justify-content:center}
+ul.qs li{background:#fff;border:2px solid var(--card-line);border-radius:16px;padding:20px 26px;font-size:33px;line-height:1.4;display:flex;gap:18px;align-items:center}
+
+/* closing */
+.end{flex:1;min-height:0;display:flex;gap:50px;align-items:center}
+.end .qrbig{flex:0 0 480px;background:#fff;border-radius:24px;padding:22px;box-shadow:0 3px 14px rgba(0,0,0,.12)}
+.end .qrbig img{width:100%;display:block}
+.end .tx{flex:1}
+.end .logos{display:flex;gap:18px;margin-top:30px}
+
+/* ================= MECHANICS - keep ================= */
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;background:#2E2D2A;overflow:hidden;font-family:var(--fb)}
+#stage{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;overflow:hidden}
+/* flex:0 0 1280px is the fix for the deck SHRINKING on narrow windows - do not remove */
+#deck{width:1280px;height:720px;flex:0 0 1280px;position:relative;transform-origin:center center;
+  overflow:hidden;background:var(--paper);box-shadow:0 24px 80px rgba(0,0,0,.55)}
+.slide{position:absolute;inset:0;padding:46px 70px;display:none;flex-direction:column;
+  background:var(--paper);color:var(--ink);overflow:hidden}
+.slide.on{display:flex}
+.split{display:flex;gap:44px;flex:1;min-height:0;align-items:center}
+.split>.tx{flex:1.1;min-width:0}
+.split>.im{flex:1;min-width:0;align-self:stretch;display:flex;align-items:center;justify-content:center}
+.split>.im img{max-width:100%;max-height:100%;object-fit:contain;border-radius:16px;box-shadow:0 4px 18px rgba(0,0,0,.18)}
+.wide-im{flex:1;min-height:0;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.wide-im img{max-width:100%;max-height:100%;object-fit:contain;border-radius:14px}
+.mid{justify-content:center;text-align:center;align-items:center}
+.vidwrap{flex:1;min-height:0;display:flex;align-items:center;justify-content:center}
+.vidwrap video{max-width:100%;max-height:100%;border-radius:10px;background:#000}
+.f{opacity:0;transform:translateY(9px);transition:opacity .3s ease,transform .3s ease}
+.f.vis{opacity:1;transform:none}
+#bar{position:fixed;bottom:0;right:0;height:4px;background:var(--band);transition:width .25s ease;z-index:9}
+#num{position:fixed;bottom:14px;left:20px;color:#8d8b86;font-size:13px;letter-spacing:1px;z-index:9;direction:ltr}
+#help{position:fixed;bottom:14px;right:20px;color:#75736e;font-size:12px;z-index:9}
+</style>
+</head>
+<body>
+<div id="stage"><div id="deck">
+
+<!-- 1 title (working title - Tom has not approved it yet) -->
+<section class="slide title">
+  <div class="deco"><div class="deco-c"></div><div class="deco-s"></div><div class="deco-d"></div></div>
+  <div class="t-logos">
+    <span class="plate"><img src="assets/ono-logo.svg" alt="הקריה האקדמית אונו"></span>
+    <span class="plate"><img src="assets/tom-logo.png" alt="תום הגלעדי"></span>
+  </div>
+  <div class="t-kicker">ועדת ההוראה של הפקולטה למדעי הרוח והחברה</div>
+  <h1>הוראה, למידה והערכה<br><span class="hl">בעידן הבינה המלאכותית</span></h1>
+  <div class="t-meta">תום הגלעדי <span>· מפגש 1 מתוך 4 · 3.12.2026</span></div>
+</section>
+
+<!-- 2 self introduction: career path, as few words as possible. No portrait of Tom: he is standing in front of the audience. -->
+<section class="slide bio">
+  <div class="b-head"><span class="b-name">תום הגלעדי</span><span class="b-tag">נעים להכיר</span></div>
+  <div class="b-path">
+    <div class="b-lane">
+      <div class="lab lab-edu">מעל עשרים שנה<br>בחינוך</div>
+      <div class="b-row">
+        <div class="st"><div class="tile" style="width:300px;height:181px"><img src="assets/shorashim.png" alt="בית ספר שורשים"></div><div class="cap">הקמה וניהול</div></div>
+        <div class="st"><div class="tile" style="width:300px;height:170px"><img src="assets/pisga.png" alt="מרכז פסגה תל אביב-יפו"></div><div class="cap">סגן מנהל</div></div>
+        <div class="st"><div class="tile" style="width:224px;height:196px"><img src="assets/future-scientists.jpg" alt="מרכז מדעני העתיד"></div><div class="cap">הפן החברתי-רגשי</div></div>
+      </div>
+    </div>
+    <div class="b-pivot"><span class="pv-line"></span><span class="pv-chip"><b>2022</b><span>צ'אט ג'יפיטי יוצא לעולם</span></span><span class="pv-line"></span></div>
+    <div class="b-lane">
+      <div class="lab lab-ai">ארבע שנים של<br>בינה מלאכותית</div>
+      <div class="b-row">
+        <div class="st"><div class="tile" style="width:190px;height:190px"><img src="assets/podcast.jpg" alt="הפודקאסט דיבורי בינה"></div><div class="cap">פודקאסט</div></div>
+        <div class="st"><div class="tile" style="width:420px;height:190px"><img src="assets/community.jpg" alt="קהילת בינה מלאכותית בחינוך ובאקדמיה"></div><div class="cap">קהילה</div></div>
+        <div class="st"><div class="tile" style="width:143px;height:226px"><img src="assets/book.png" alt="הספר אהבת למידה וחדוות גילוי"></div><div class="cap">ספר</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 3 framing + round of introductions -->
+<section class="slide">
+  <div class="kicker">לפני שמתחילים</div>
+  <h2>סבב היכרות</h2>
+  <p class="lead">המפגשים שלנו הם חלק מסדרת המפגשים של הפורום הזה. לכן, לבקשת המכללה, מתחילים בסבב היכרות <span class="r">בנחת</span>.</p>
+  <div class="round f">
+    <div class="rc"><span class="n">1</span>שם</div>
+    <div class="rc"><span class="n">2</span>פקולטה</div>
+    <div class="rc"><span class="n">3</span>תפקיד במכללה</div>
+    <div class="rc wide"><span class="n">4</span>המפגש שבין בינה מלאכותית לתחום האקדמי שלי</div>
+    <div class="rc wide"><span class="n">5</span>
+      <div>הרגלי השימוש שלי בכלי בינה מלאכותית
+        <div class="chips"><span>לאילו צרכים</span><span>באילו כלים</span><span>באיזו תדירות</span><em>בהקשר המקצועי ובכלל</em></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 4 separator: the talk -->
+<section class="slide sep">
+  <div class="deco"><div class="deco-c"></div><div class="deco-s"></div></div>
+  <h2>ארבע שנים של בינה מלאכותית</h2>
+  <div class="agenda">
+    <div class="it"><span class="num">01</span>נעים להכיר</div>
+    <div class="it act"><span class="num">02</span>ארבע שנים של בינה מלאכותית</div>
+    <div class="it"><span class="num">03</span>מוטיבציית הסטודנט</div>
+    <div class="it"><span class="num">04</span>התנסות</div>
+    <div class="it"><span class="num">05</span>שיתוף</div>
+  </div>
+</section>
+
+<!-- 5 what changed since ChatGPT - from the Deans Forum deck, 11.11.2026 -->
+<section class="slide">
+  <div class="kicker">30.11.2022 · ארבע שנים</div>
+  <h2>מה השתנה מאז שיצא
+    <span class="en">ChatGPT</span>
+  </h2>
+  <div class="tl3">
+    <div class="stg f"><span class="yr">2023</span><h4>שואלים ומקבלים</h4><p>צ'אט שעונה על שאלות ומנסח טקסטים.</p></div>
+    <div class="stg f"><span class="yr">2025</span><h4>כלים שמעבדים ומייצרים</h4><p>מסכמים, מחפשים מקורות, ממפים ידע. ומייצרים תוצרים: תמונה, מצגת, סרטון קצר. עדיין לא תמיד טוב.</p></div>
+    <div class="stg now f"><span class="yr">2026</span><h4>סוכנים שעושים</h4><p>מקבלים משימה שלמה ומבצעים אותה מקצה לקצה: קוראים, מתכננים, כותבים, בודקים.</p></div>
+  </div>
+</section>
+
+<!-- 6 Emma video (Nuance Labs, 9.11.2026), Hebrew subtitles burned in -->
+<section class="slide">
+  <div class="kicker">ניואנס לאבס · 9.11.2026</div>
+  <h2 style="font-size:44px;margin-bottom:12px">אמה - שיחה <span class="r">פנים אל פנים</span> עם בינה מלאכותית</h2>
+  <div class="vidwrap"><video src="assets/emma-he.mp4" poster="assets/emma-he.jpg" controls preload="metadata" playsinline></video></div>
+</section>
+
+<!-- 7 the 3D yin-yang learning unit -->
+<section class="slide">
+  <div class="split">
+    <div class="tx">
+      <div class="kicker" style="display:inline-block">לומדה</div>
+      <h2>יין ויאנג: מציור שטוח לכדור</h2>
+      <p class="lead">לומדה בתלת מימד שנבנתה בשיחה עם בינה מלאכותית: שמונה שלבים, קריינות ומעבדה חופשית.</p>
+      <p style="margin-top:30px"><a class="btn" href="https://tomhagiladi.github.io/yin-yang-3d/" target="_blank" rel="noopener">פתיחת הלומדה</a></p>
+    </div>
+    <div class="im" style="flex:1.35"><img src="assets/yin-yang.jpg" alt="מסך הפתיחה של הלומדה על היין והיאנג"></div>
+  </div>
+</section>
+
+<!-- 8 first question - heading only (Tom, 3.12.2026) -->
+<section class="slide q">
+  <div class="kicker">שאלה ראשונה</div>
+  <h2 style="font-size:80px;line-height:1.26;margin-bottom:0">האם יהיה טעם שמורים ומרצים יחזיקו ברכיב התפקיד של <span class="r">העברת ידע</span>?</h2>
+</section>
+
+<!-- 9 second question -->
+<section class="slide q">
+  <div class="kicker">שאלה שנייה</div>
+  <h2 style="font-size:68px">אם כך, האם יש טעם להפגיש סטודנטים עם מרצה, <span class="r">בזמן ובמרחב</span>?</h2>
+  <p class="lead f" style="margin-top:14px;font-size:38px">לצורך תהליך למידה שאינו העברה של:</p>
+  <div class="q-chips f"><span>ידע קונקרטי</span><span>מושגים</span><span>עובדות</span></div>
+</section>
+
+<!-- 11 separator: student motivation + who was at the conference -->
+<section class="slide sep">
+  <div class="deco"><div class="deco-c"></div><div class="deco-s"></div></div>
+  <h2>מוטיבציית הסטודנט</h2>
+  <div class="agenda">
+    <div class="it"><span class="num">01</span>נעים להכיר</div>
+    <div class="it"><span class="num">02</span>ארבע שנים של בינה מלאכותית</div>
+    <div class="it act"><span class="num">03</span>מוטיבציית הסטודנט</div>
+    <div class="it"><span class="num">04</span>התנסות</div>
+    <div class="it"><span class="num">05</span>שיתוף</div>
+  </div>
+  <div class="sep-q f">מי היה בהרצאה שלי בכנס המרצים, ב-9.9?</div>
+</section>
+
+<!-- 12 two students - from the Hebrew University deck, 8.9.2026 -->
+<section class="slide">
+  <div class="kicker">סיפור על מוטיבציות</div>
+  <h2 style="font-size:44px;margin-bottom:10px">שני סטודנטים, אותה הרצאה</h2>
+  <div class="wide-im"><img src="assets/students.jpg" alt="שני סטודנטים באולם הרצאות: צעיר משועמם ומנותק לצד לומד מבוגר מרותק"></div>
+  <p class="huge f" style="margin-top:12px;font-size:38px;text-align:center">מה שמפריד ביניהם הוא לא יכולת. <span class="r">זו מוטיבציה.</span></p>
+</section>
+
+<!-- 13 two motivations, two uses - from the Hebrew University deck, 8.9.2026 -->
+<section class="slide">
+  <h2 style="font-size:48px;margin-bottom:16px">שתי מוטיבציות, שני שימושים</h2>
+  <div class="mot">
+    <div class="col">
+      <div class="card alt f">
+        <h4>רוצה תעודה</h4>
+        <p>משתמש בבינה כדי <b>לעקוף</b> את הלמידה.</p>
+      </div>
+      <div class="card f">
+        <h4>רוצה ללמוד</h4>
+        <p>משתמש בה כמורה פרטי, כמנטור, <b>כשותפת חשיבה</b>.</p>
+      </div>
+    </div>
+    <div class="say">
+      <p class="huge f" style="font-size:46px">אותו כלי בדיוק -<br><span class="r">המשתמש הוא שמשתנה.</span></p>
+      <div class="rule f"></div>
+      <p class="lead f">המערכת האקדמית נלחמת בכלי. אבל הבעיה מעולם לא הייתה הכלי.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 14 the motivation question -->
+<section class="slide q">
+  <div class="kicker">שאלה</div>
+  <p class="lead">אם המוטיבציה היא מפתח כל כך חשוב לאופן שבו הסטודנט ישתמש בבינה המלאכותית בתהליכי הלמידה שלו -</p>
+  <h2 class="f" style="margin-top:22px;font-size:66px">האם יש לנו דרך לעורר בו <span class="r">מוטיבציה פנימית</span> ללמידה?</h2>
+</section>
+
+<!-- 15 the exercise; the QR is the last reveal -->
+<section class="slide">
+  <div class="kicker">התנסות</div>
+  <h2>מציאת עניין בכל נושא?</h2>
+  <div class="ex">
+    <div class="steps">
+      <div class="step f"><span class="n">1</span><p>מבקשים מהבינה רשימה של עשרה נושאים <b>אזוטריים</b>, נישתיים ולא מוכרים, בלי קשר ביניהם.</p></div>
+      <div class="step f"><span class="n">2</span><p>בוחרים את הנושא שנראה <span class="r">הכי משעמם</span>, זה שהכי פחות מתחברים אליו.</p></div>
+      <div class="step f"><span class="n">3</span><p>שואלים את הבינה: מה מעניין בנושא הזה? ואילו שאלות מעניינות אפשר לשאול עליו?</p></div>
+    </div>
+    <div class="qr f"><img src="assets/practice-qr.png" alt="קוד לסריקה: הנחיות לתרגול"><b>הנחיות לתרגול</b></div>
+  </div>
+</section>
+
+<!-- 16 one general question after the exercise (Tom's wording, 3.12.2026) -->
+<section class="slide q">
+  <div class="kicker">שיחה אחרי ההתנסות</div>
+  <h2 style="font-size:70px;line-height:1.28;margin-bottom:0">מה הייתה החוויה שלכם מול הבינה וכיצד היא קשורה ל<span class="r">תחושת המוטיבציה</span> שלכם?</h2>
+</section>
+
+<!-- 17 second activity: the topics of my own course. Deliberately NOT linked to the "boring topic". -->
+<section class="slide">
+  <div class="kicker">התנסות שנייה</div>
+  <h2>הנושאים של הקורס שלי</h2>
+  <div class="ex">
+    <div class="steps">
+      <div class="step f"><span class="n">1</span><p>מציגים לבינה את הקורס: שם הקורס והנושאים המרכזיים בו.</p></div>
+      <div class="step f"><span class="n">2</span><p>שואלים: <b>מה מעניין</b> בנושאים האלה?</p></div>
+      <div class="step f"><span class="n">3</span><p>ושואלים: אילו <span class="r">שאלות מעניינות</span> אפשר לשאול עליהם?</p></div>
+    </div>
+    <div class="qr f"><img src="assets/practice-qr.png" alt="קוד לסריקה: הנחיות לתרגול"><b>הנחיות לתרגול</b></div>
+  </div>
+</section>
+
+<!-- 18 last part: sharing successful practices -->
+<section class="slide q">
+  <div class="kicker">שיתוף</div>
+  <h2 style="font-size:66px">התנסויות מוצלחות מול <span class="r">אתגרי התקופה</span></h2>
+  <p class="lead f" style="font-size:37px">האם יישמתם בכיתות שלכם, ראיתם או שמעתם על פרקטיקות מעניינות, שנתנו מענה לסוגיות של הוראה בעידן הבינה המלאכותית?</p>
+  <div class="q-chips f" style="margin-top:30px"><span>יישמתי בכיתה</span><span>ראיתי</span><span>שמעתי</span></div>
+</section>
+
+<!-- 19 a small experiment until the next session -->
+<section class="slide q">
+  <div class="kicker">עד המפגש הבא</div>
+  <h2 style="font-size:70px">ניסוי קטן</h2>
+  <p class="huge f" style="font-size:50px;line-height:1.35">להריץ את ההתנסות של היום פעם אחת עם הסטודנטים שלכם, ולחזור עם דבר אחד <span class="r">שהפתיע</span>.</p>
+</section>
+
+<!-- spare activity, in case time remains: the expert test (Tom, 3.12.2026). The closing slide stays LAST. -->
+<section class="slide">
+  <div class="kicker">התנסות שלישית</div>
+  <h2>מבחן המומחה</h2>
+  <div class="ex">
+    <div class="steps">
+      <div class="step f"><span class="n">1</span><p>מתחלקים לזוגות, ממחלקות שונות. בכל זוג: <b>לומד</b> ו<b>מומחה</b>.</p></div>
+      <div class="step f"><span class="n">2</span><p>הלומד מבקש מהבינה ללמד אותו מושג יסוד מהתחום של המומחה. חמש דקות.</p></div>
+      <div class="step f"><span class="n">3</span><p>המומחה צופה ושופט: מה היה נכון, מה חסר, ומה <span class="r">רק מומחה</span> היה מוסיף.</p></div>
+      <div class="step f"><span class="n">4</span><p>מתחלפים בתפקידים.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- the plenary question after the expert test -->
+<section class="slide q">
+  <div class="kicker">שיחה אחרי ההתנסות</div>
+  <h2 style="font-size:78px;line-height:1.28;margin-bottom:0">מה הוסיף המומחה, <span class="r">שהבינה לא נתנה</span>?</h2>
+</section>
+
+<!-- closing: always the last slide of the deck (Tom, 3.12.2026) -->
+<section class="slide">
+  <div class="end">
+    <div class="tx">
+      <h1>תודה</h1>
+      <p class="lead" style="margin-top:10px">תום הגלעדי</p>
+      <p class="lead f" style="margin-top:26px">המפגש הבא: יום חמישי, <span class="r">24.12.2026</span></p>
+      <div class="logos">
+        <span class="plate"><img src="assets/ono-logo.svg" alt="הקריה האקדמית אונו"></span>
+        <span class="plate"><img src="assets/tom-logo.png" alt="תום הגלעדי"></span>
+      </div>
+    </div>
+    <div class="qrbig"><img src="assets/linktree-qr.png" alt="קוד לסריקה: הקישורים של תום הגלעדי"></div>
+  </div>
+</section>
+
+</div></div>
+<div id="bar"></div><div id="num"></div>
+<div id="help">חץ שמאלה: קדימה · חץ ימינה: אחורה · F: מסך מלא</div>
+
+<script>
+(function(){
+  const deck=document.getElementById('deck'), slides=[...deck.querySelectorAll('.slide')];
+  const bar=document.getElementById('bar'), num=document.getElementById('num');
+  let si=0, fi=0, lockHash=false;
+  function frags(){ return [...slides[si].querySelectorAll('.f')]; }
+  function render(){
+    slides.forEach((s,i)=>s.classList.toggle('on', i===si));
+    frags().forEach((f,i)=>f.classList.toggle('vis', i<fi));
+    bar.style.width=((si+1)/slides.length*100)+'%';
+    num.textContent=(si+1)+' / '+slides.length;
+    lockHash=true; location.hash=(si+1); setTimeout(()=>{lockHash=false;},0);
+    deck.querySelectorAll('video').forEach(v=>{ if(!v.closest('.slide').classList.contains('on')) v.pause(); });
+  }
+  function next(){
+    const v=slides[si].querySelector('video');                 // video: first advance plays it
+    if(v && !v.dataset.played){ v.dataset.played='1'; v.play(); return; }
+    if(fi<frags().length){ fi++; } else if(si<slides.length-1){ si++; fi=0; }
+    render();
+  }
+  function prev(){ if(fi>0){ fi--; } else if(si>0){ si--; fi=frags().length; } render(); }
+  function goto(n){ si=Math.max(0,Math.min(slides.length-1,n)); fi=frags().length; render(); }
+  // Hebrew deck reads right-to-left: LEFT = forward, RIGHT = back (Tom, 3.10.2026)
+  document.addEventListener('keydown', e=>{
+    if(e.target.tagName==='VIDEO' || e.target.isContentEditable) return;
+    switch(e.key){
+      case 'ArrowLeft': case 'PageDown': case ' ': case 'Enter': e.preventDefault(); next(); break;
+      case 'ArrowRight': case 'PageUp': case 'Backspace': e.preventDefault(); prev(); break;
+      case 'ArrowDown': e.preventDefault(); goto(si+1); break;
+      case 'ArrowUp': e.preventDefault(); goto(si-1); break;
+      case 'Home': e.preventDefault(); goto(0); break;
+      case 'End': e.preventDefault(); goto(slides.length-1); break;
+      case 'f': case 'F': document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen(); break;
+    }
+  });
+  // clicks on the video, a link, a button or the live list never advance the slide
+  deck.addEventListener('click', e=>{ if(e.target.closest('video,a,button,[contenteditable]')) return; next(); });
+  addEventListener('hashchange', ()=>{ if(lockHash) return; const n=parseInt(location.hash.slice(1)); if(n>=1&&n<=slides.length&&n-1!==si){ si=n-1; fi=0; render(); } });
+  function fit(){ deck.style.transform='scale('+Math.min(innerWidth/1280, innerHeight/720)+')'; }
+  addEventListener('resize', fit); fit();
+  const start=parseInt(location.hash.slice(1)); if(start>=1&&start<=slides.length){ si=start-1; }
+  render();
+
+})();
+</script>
+</body>
+</html>
