@@ -161,6 +161,12 @@ html,body{height:100%;background:#2E2D2A;overflow:hidden;font-family:var(--fb)}
 #num{position:fixed;bottom:14px;left:20px;color:#8d8b86;font-size:13px;letter-spacing:1px;z-index:9;direction:ltr}
 #help{position:fixed;bottom:14px;right:20px;color:#75736e;font-size:12px;z-index:9}
 
+.sa .lb{font-size:24px;color:#5F5B54;flex:none}
+.sa .bx.big{font-family:var(--fh);font-weight:700;font-size:46px;line-height:1.3;flex:1;display:flex;flex-direction:row;align-items:center;justify-content:center;text-align:center}
+.bi.wide ol li{font-size:24px;padding:6px 26px}
+.bi.wide ol li b{font-size:31px}
+.dm.solo .tx{gap:26px}
+.dm.solo .tx>div{font-size:42px;padding:44px 40px}
 .btn:focus-visible,.sim input:focus-visible,.src a:focus-visible{outline:4px solid var(--pop);outline-offset:3px}
 /* recap */
 .rec{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;flex:1;min-height:0}
@@ -238,8 +244,8 @@ h2.s2{font-size:48px;margin-bottom:14px}
 .dir .rw>div.brk{border-right:8px solid var(--pop)}
 /* self assessment */
 .sa{flex:1;min-height:0;display:flex;gap:30px}
-.sa .stp{flex:0 0 440px;display:flex;flex-direction:column;gap:12px}
-.sa .stp>div{flex:1;background:#fff;border:2px solid var(--card-line);border-radius:16px;padding:10px 20px;display:flex;align-items:center;gap:16px;font-size:26px;line-height:1.32}
+.sa .stp{flex:1.25;display:flex;flex-direction:column;gap:12px}
+.sa .stp>div{flex:1;background:#fff;border:2px solid var(--card-line);border-radius:16px;padding:10px 20px;display:flex;align-items:center;gap:16px;font-size:30px;line-height:1.32}
 .sa .exm{flex:1;display:flex;flex-direction:column;gap:14px}
 .sa .bx{border-radius:18px;padding:10px 24px;font-size:25px;line-height:1.42}
 .sa .bx b.t{display:block;font-size:22px;color:var(--muted);margin-bottom:4px}
@@ -288,7 +294,7 @@ h2.s2{font-size:48px;margin-bottom:14px}
 <section class="slide title"><div class="deco"><div class="deco-c"></div><div class="deco-s"></div><div class="deco-d"></div></div><div class="t-logos"><span class="plate"><img src="assets/ono-logo.svg" alt="הקריה האקדמית אונו"></span><span class="plate"><img src="assets/tom-logo.png" alt="תום הגלעדי"></span></div>
 <div class="t-kicker">ועדת ההוראה של הפקולטה למדעי הרוח והחברה</div>
 <h1>הערכה בעידן הבינה המלאכותית:<br><span class="hl">מה אפשר לנסות</span></h1>
-<div class="t-meta">תום הגלעדי <span>· מפגש 2 מתוך 4 · 24.12.2026</span></div></section>
+<div class="t-meta">תום הגלעדי <span>· מפגש 2 מתוך 3 · 24.12.2026</span></div></section>
 
 <section class="slide" style="padding:44px 58px 46px"><h2>במפגש הקודם</h2><div class="rec">
 <div class="c f"><div class="pic"><img src="assets/emma-he.jpg" alt="אמה, דמות של בינה מלאכותית, על מסך של טלפון"></div><h4>ארבע שנים</h4><p>מצ'אט ג'יפיטי ועד אמה והסוכנים</p></div>
@@ -312,7 +318,7 @@ h2.s2{font-size:48px;margin-bottom:14px}
 <p class="f" style="font-size:28px;margin:16px 0 0">בסיבוב השני עשיתם את אותו הדבר עם הנושאים של הקורס שלכם.</p>
 <div class="f" style="flex:1;display:flex;align-items:center;justify-content:space-between;gap:30px"><p class="huge" style="font-size:47px">מה קרה כשניסיתם בכיתה?<br>מה <span class="r">הפתיע</span> אתכם?</p><a class="btn" style="font-size:23px;background:transparent;color:var(--ink);border:2px solid var(--ink)" href="https://tomhagiladi.github.io/ono-humanities-ai-2026/explore.html" target="_blank" rel="noopener">ההנחיות לתרגיל</a></div></section>
 
-<section class="slide" style="padding:30px 54px 40px"><h2 class="s2" style="margin-bottom:8px">ארבעה כיוונים, ואין פתרון קסם</h2><div class="dir"><div class="rw hd"><span></span><span>מה זה אומר</span><span>מה זה פותר</span><span>איפה זה נשבר</span></div><div class="rw f"><div class="nm"><span>תוצר<br>משמעותי</span></div><div>הסטודנט יוצר משהו שמישהו באמת צריך, מדויק ונכון, בעבודה רבה עם הבינה</div><div>בלי ידע וחשיבה משלו אי אפשר להגיע לתוצר כזה. לכן לא צריך לשאול אם השתמש בבינה</div><div class="brk">כשהבינה עושה את זה לבד, טוב ממומחה. אז כבר אין אתגר לסטודנט</div></div><div class="rw f"><div class="nm"><span>הערכה עצמית מנומקת</span></div><div>הסטודנט בונה מחוון לעבודה שלו, נותן לעצמו ציונים, ומנמק כל ציון</div><div>הסטודנט לא יכול להתחמק מההערכה. גם אם נעזר בבינה, הנימוקים צריכים לשכנע את המרצה</div><div class="brk">כשהבינה כותבת את העבודה, בונה את המחוון ומעריכה את עצמה</div></div><div class="rw f"><div class="nm"><span>מסע הערכה בוויב קודינג</span></div><div>המרצה בונה אפליקציה בשיחה עם הבינה, בלי קוד. הסטודנט עובר בה מסע של משימות</div><div>הסטודנט עושה דברים שאי אפשר לעשות על דף, ומה שעשה מגיע אל המרצה</div><div class="brk">כשהאפליקציה היא בעצם מבחן רגיל, שרק עבר למסך</div></div><div class="rw f"><div class="nm"><span>בחינה בעל פה עם בוט</span></div><div>בוט בוחן את הסטודנט בשיחה קולית, לפי הנחיות שהמרצה כתב</div><div>הסטודנט מסביר במילים שלו, אז הוא חייב לדעת באמת. ובוט יכול לבחון מאות סטודנטים</div><div class="brk">כשלסטודנט קשה לדבר עם בוט. אבל גם מבחן בכתב קשה לחלק מהסטודנטים</div></div></div></section>
+<section class="slide" style="padding:30px 54px 40px"><h2 class="s2" style="margin-bottom:8px">ארבעה כיוונים, ואין פתרון קסם</h2><div class="dir"><div class="rw hd"><span></span><span>מה זה אומר</span><span>מה זה פותר</span><span>איפה זה נשבר</span></div><div class="rw f"><div class="nm"><span>תוצר<br>משמעותי</span></div><div>הסטודנט יוצר משהו שמישהו באמת צריך, מדויק ונכון, בעבודה עם הבינה כשותף חשיבה</div><div>בלי ידע וחשיבה משלו אי אפשר להגיע לתוצר כזה. לכן לא צריך לשאול אם השתמש בבינה</div><div class="brk">כשהבינה עושה את זה לבד, טוב ממומחה. אז כבר אין אתגר לסטודנט</div></div><div class="rw f"><div class="nm"><span>הערכה עצמית מנומקת</span></div><div>הסטודנט בונה מחוון לעבודה שלו, נותן לעצמו ציונים, ומנמק כל ציון</div><div>הסטודנט לא יכול להתחמק מההערכה. גם אם נעזר בבינה, הנימוקים צריכים לשכנע את המרצה</div><div class="brk">כשהבינה כותבת את העבודה, בונה את המחוון ומעריכה את עצמה</div></div><div class="rw f"><div class="nm"><span>מסע הערכה בוויב קודינג</span></div><div>המרצה בונה אפליקציה בשיחה עם הבינה, בלי קוד. הסטודנט עובר בה מסע של משימות</div><div>הסטודנט עושה דברים שאי אפשר לעשות על דף, ומה שעשה מגיע אל המרצה</div><div class="brk">כשהאפליקציה היא בעצם מבחן רגיל, שרק עבר למסך</div></div><div class="rw f"><div class="nm"><span>בחינה בעל פה עם בוט</span></div><div>בוט בוחן את הסטודנט בשיחה קולית, לפי הנחיות שהמרצה כתב</div><div>הסטודנט מסביר במילים שלו, אז הוא חייב לדעת באמת. ובוט יכול לבחון מאות סטודנטים</div><div class="brk">כשלסטודנט קשה לדבר עם בוט. אבל גם מבחן בכתב קשה לחלק מהסטודנטים</div></div></div></section>
 
 <section class="slide" data-zoom="25" style="padding:34px 58px 34px"><div class="top"><div class="kicker">תוצר משמעותי</div><div class="map" aria-label="כיוון 1 מתוך 4"><i class="on"></i><i></i><i></i><i></i></div></div>
 <h2 class="s2">שלושה סימנים לתוצר משמעותי</h2>
@@ -323,28 +329,26 @@ h2.s2{font-size:48px;margin-bottom:14px}
 <div class="c real f"><span class="w">כבר קורה: סמינר הקיבוצים</span><h4>כלי להערכת שפה</h4><p>סטודנטיות בונות כלי שבודק שפה, ובודקות בעזרתו תלמידים בכיתות א'-ג'.</p></div></div>
 <div class="bottom f" style="font-size:35px">ואם הבינה כבר עושה את זה לבד, טוב ממומחה? <span class="r">מחפשים אתגר אחר.</span></div></section>
 
-<section class="slide" data-zoom="45" style="padding:34px 58px 30px"><div class="top"><div class="kicker">הערכה עצמית מנומקת</div><div class="map" aria-label="כיוון 2 מתוך 4"><i></i><i class="on"></i><i></i><i></i></div></div>
+<section class="slide" data-zoom="45" style="padding:34px 58px 44px"><div class="top"><div class="kicker">הערכה עצמית מנומקת</div><div class="map" aria-label="כיוון 2 מתוך 4"><i></i><i class="on"></i><i></i><i></i></div></div>
 <h2 class="s2">הסטודנט מעריך את עצמו. המרצה מעריך את ההערכה</h2>
-<div class="sa"><div class="stp">
-<div class="f"><span class="n">1</span><span>הסטודנט מכין עבודה, ועדיף <b>תוצר משמעותי</b></span></div>
-<div class="f"><span class="n">2</span><span>הוא בונה <b>מחוון משלו</b>. לכל סטודנט יש מחוון אחר</span></div>
-<div class="f"><span class="n">3</span><span>הוא נותן לעצמו ציון בכל סעיף, <b>ומנמק</b></span></div>
-<div class="f"><span class="n">4</span><span>הוא כותב גם איך <b>עבד עם הבינה</b>, בדרך שהוא בוחר</span></div></div>
-<div class="exm"><div class="bx weak f"><b class="t">דוגמה: תוכנית לנוער. הסעיף: זיהוי הצורך</b>"נתתי לעצמי 95. בדקתי לעומק, והצורך ברור וחשוב מאוד."</div>
-<div class="bx good f"><div>"נתתי לעצמי 80. חשבתי שלנוער חסר מקום להיפגש. <span class="mk k1 f">ראיינתי שמונה בני נוער, ושישה אמרו שיש מקום, אבל אין אוטובוס הביתה בערב.</span> <span class="mk k2 f">לכן הצעתי הסעות במקום מועדון.</span> <span class="mk k3 f">הורדתי 20 נקודות, כי לא ראיינתי את מי שהפסיקו להגיע."</span></div>
-<div class="lg f"><span class="k1">מה הוא בדק</span><span class="k2">מה הוא שינה</span><span class="k3">מה עוד חסר</span></div></div><div class="bx weak f"><b class="t">ובסעיף על העבודה עם הבינה</b>"הבינה הציעה מועדון. אחרי הראיונות הבנתי שזה לא הצורך, ודחיתי את ההצעה."</div></div></div>
-<div class="bottom f">איזו משתי ההערכות <span class="r">שכנעה אתכם</span>?</div></section>
+<div class="sa"><div class="stp"><b class="lb">מה הסטודנט עושה</b>
+<div class="f"><span class="n">1</span><span>מכין עבודה, ועדיף <b>תוצר משמעותי</b></span></div>
+<div class="f"><span class="n">2</span><span>בונה <b>מחוון משלו</b>. זה בסדר שלכל סטודנט ייצא מחוון שונה</span></div>
+<div class="f"><span class="n">3</span><span>נותן לעצמו ציון בכל סעיף, <b>ומנמק</b></span></div>
+<div class="f"><span class="n">4</span><span>כותב גם איך <b>עבד עם הבינה</b>, בדרך שהוא בוחר</span></div></div>
+<div class="exm"><b class="lb">מה המרצה מעריך</b>
+<div class="bx good big f"><span>האם המחוון <span class="r">מתאים לתוצר</span>?</span></div>
+<div class="bx good big f"><span>האם הנימוקים <span class="r">משכנעים</span>?</span></div></div></div></section>
 
 <section class="slide" data-zoom="65" style="padding:34px 58px 30px"><div class="top"><div class="kicker">מסע הערכה בוויב קודינג</div><div class="map" aria-label="כיוון 3 מתוך 4"><i></i><i></i><i class="on"></i><i></i></div></div>
-<h2 class="s2" style="margin-bottom:6px">מסע, ולא מבחן על מסך</h2><p class="dim" style="font-size:26px">המסע שבניתי לפקולטה למקצועות הבריאות באונו. מה הסטודנט עושה בכל תחנה?</p>
-<div class="jr"><div class="stn f"><div class="dot">1</div><h4>מפגש עם מושג</h4><div class="iv">משוחח עם הבינה על מושג, ומנסח מה עוד לא ברור לו</div></div><div class="stn f"><svg viewBox="0 0 285 150" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M285 42 C205 42 85 104 0 104"/></svg><div class="dot">2</div><h4>שיחה בזוגות</h4><div class="iv">מסביר בקול לסטודנט אחר, בלי מסך, ושומע הסבר שונה</div></div><div class="stn f"><svg viewBox="0 0 285 150" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M285 104 C205 104 85 42 0 42"/></svg><div class="dot">3</div><h4>ניתוח תרחיש</h4><div class="iv">מנתח מקרה מהשטח בעזרת מה שלמד</div></div><div class="stn f"><svg viewBox="0 0 285 150" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M285 42 C205 42 85 104 0 104"/></svg><div class="dot">4</div><h4>תוצר אישי</h4><div class="iv">יוצר תוצר שיש בו ניסיון, שיקול דעת ודילמה משלו</div></div></div>
+<h2 class="s2" style="margin-bottom:6px">מסע, ולא מבחן על מסך</h2><p class="dim" style="font-size:26px">מסע שבניתי כהדגמה לסגל הפקולטה למקצועות הבריאות באונו. מה עושים בכל תחנה?</p>
+<div class="jr"><div class="stn f"><div class="dot">1</div><h4>מפגש עם מושג</h4><div class="iv">משוחחים עם הבינה על מושג, ומנסחים מה עוד לא ברור</div></div><div class="stn f"><svg viewBox="0 0 285 150" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M285 42 C205 42 85 104 0 104"/></svg><div class="dot">2</div><h4>שיחה בזוגות</h4><div class="iv">מסבירים בקול בזוגות, בלי מסך, ושומעים הסבר שונה</div></div><div class="stn f"><svg viewBox="0 0 285 150" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M285 104 C205 104 85 42 0 42"/></svg><div class="dot">3</div><h4>ניתוח תרחיש</h4><div class="iv">מנתחים מקרה מהשטח בעזרת מה שלמדו</div></div><div class="stn f"><svg viewBox="0 0 285 150" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M285 42 C205 42 85 104 0 104"/></svg><div class="dot">4</div><h4>תוצר אישי</h4><div class="iv">יוצרים תוצר שיש בו ניסיון, שיקול דעת ודילמה אישית</div></div></div>
 <div class="jend f"><div class="q1">יצא לכם מבחן רגיל, רק על מסך? <span class="r">חשבו מחדש.</span></div><a class="btn" href="https://tomhagiladi.github.io/zpd-learning-journey/" target="_blank" rel="noopener">פתיחת המסע</a></div></section>
 
-<section class="slide" data-zoom="85" style="padding:30px 58px 26px"><div class="top" style="margin-bottom:8px"><div class="kicker">בחינה בעל פה</div><div class="map" aria-label="כיוון 4 מתוך 4"><i></i><i></i><i></i><i class="on"></i></div></div>
-<h2 class="s2" style="margin-bottom:6px">איפה כבר בוחנים בעל פה, עם בוחן אנושי?</h2>
-<div class="wt"><div class="rw hd"><span></span><span>מה עושים שם</span><span>מה גילו</span></div><div class="rw f"><div class="nm"><b>פילוסופיה</b>ויליאמס, ארצות הברית</div><div>כל סטודנט מגן על עבודת הסיום שלו בשיחה של 45 דקות</div><div>14 סטודנטים דרשו 11 שעות של המרצה</div></div><div class="rw f"><div class="nm"><b>כתיבה</b>סידני, אוסטרליה</div><div>הסטודנט מציג את המאמר שלו לבוחן, שמשחק עורך של מגזין</div><div>צוות מתרגלים בחן 690 סטודנטים בשבועיים</div></div><div class="rw f"><div class="nm"><b>הכשרת מורים</b>דבלין, אירלנד</div><div>שיחה מקצועית כמו בחדר מורים. היא 90% מהציון</div><div>78% אמרו שהיא מכינה לעבודה. רק 35% נהנו ממנה</div></div><div class="rw f"><div class="nm"><b>מתמטיקה</b>בריטניה</div><div>הסטודנט עונה ליד הלוח, במשך עשר דקות</div><div>כולם דיברו על לחץ. רבים למדו להסביר, ולא רק לפתור</div></div><div class="rw f"><div class="nm"><b>הנדסה</b>סן דייגו, ארצות הברית</div><div>560 סטודנטים נבחנו, רבע שעה לכל אחד</div><div>את רוב הבחינות, 88%, ערכו מתרגלים ולא המרצה</div></div></div>
-<div class="bottom f" style="font-size:31px;margin-top:12px">בכל המקומות: יותר לחץ, הכנה מסוג אחר, ו<span class="r">אדם שצריך לשבת ולבחון</span>.</div>
-<div class="src" style="margin-top:6px"><b>מקורות:</b> <a href="https://sfstandard.com/2026/11/22/oral-exams-ai-college-essays/" target="_blank" rel="noopener">קרוז, 2026</a> &nbsp;·&nbsp; <a href="https://educational-innovation.sydney.edu.au/teaching@sydney/interactive-oral-assessment-in-practice/" target="_blank" rel="noopener">אוניברסיטת סידני</a> &nbsp;·&nbsp; <a href="https://doras.dcu.ie/30854/" target="_blank" rel="noopener">וורד ועמיתים, 2024</a> &nbsp;·&nbsp; <a href="https://ueaeprints.uea.ac.uk/id/eprint/50251/" target="_blank" rel="noopener">יאנונה וסימפסון, 2015</a> &nbsp;·&nbsp; דלסון ועמיתים, 2022</div></section>
+<section class="slide" data-zoom="85" style="padding:34px 58px 26px"><div class="top"><div class="kicker">בחינה בעל פה, עם בוחן אנושי</div><div class="map" aria-label="כיוון 4 מתוך 4"><i></i><i></i><i></i><i class="on"></i></div></div>
+<h2 class="s2">מה עולה ממקומות שכבר בוחנים בעל פה?</h2>
+<div class="bi wide"><ol><li class="f"><b>סטודנטים שכותבים חלש הצליחו להסביר את אותם רעיונות בשיחה</b><span>כך דיווח מרצה לפילוסופיה, שהתיר להשתמש בבינה בכתיבת העבודה<sup>1</sup></span></li><li class="f"><b>כשנותנים לסטודנט תפקיד, הבחינה הופכת לשיחה מקצועית</b><span>למשל כותב שמציג מאמר לעורך<sup>2</sup>. קרוב ל-70% אמרו שזה עזר להם להתכונן למקצוע<sup>3</sup></span></li><li class="f"><b>בוט יכול לאמן לפני הבחינה, ואדם בוחן</b><span>הסטודנטים התאמנו מול בוט שנתן משוב, ואת הבחינה עצמה העביר אדם<sup>2</sup></span></li><li class="f"><b>זה דורש הרבה זמן ואנשים</b><span>14 סטודנטים דרשו כ-11 שעות של מרצה<sup>1</sup>. 690 סטודנטים דרשו צוות מתרגלים ושבועיים<sup>2</sup></span></li><li class="f"><b>צריך להיזהר מהטיות</b><span>המרצה עצמו מזהיר: מבטא, שטף דיבור וביטחון עצמי עלולים להשפיע<sup>1</sup></span></li></ol></div>
+<div class="src"><b>מקורות, כולם פורסמו אחרי שיצא צ'אט ג'יפיטי:</b> 1. <a href="https://sfstandard.com/2026/11/22/oral-exams-ai-college-essays/" target="_blank" rel="noopener">קרוז, מכללת ויליאמס, 2026</a> &nbsp;·&nbsp; 2. <a href="https://educational-innovation.sydney.edu.au/teaching@sydney/interactive-oral-assessment-in-practice/" target="_blank" rel="noopener">אוניברסיטת סידני</a>, בחינות מ-2024 &nbsp;·&nbsp; 3. <a href="https://doi.org/10.1080/13562517.2025.2549945" target="_blank" rel="noopener">אוניברסיטת צ'ארלס סטרט, 2025</a></div></section>
 
 <section class="slide"  style="padding:34px 58px 26px"><div class="top"><div class="kicker">בחינה בעל פה עם בוט</div><div class="map" aria-label="כיוון 4 מתוך 4"><i></i><i></i><i></i><i class="on"></i></div></div>
 <h2 class="s2">מה למדו מי שכבר ניסו בוט בוחן?</h2>
@@ -357,14 +361,16 @@ h2.s2{font-size:48px;margin-bottom:14px}
 
 <section class="slide" style="padding:34px 58px 46px"><div class="top"><div class="kicker">בחינה בעל פה עם בוט</div><div class="map" aria-label="כיוון 4 מתוך 4"><i></i><i></i><i></i><i class="on"></i></div></div>
 <h2 style="font-size:60px">אני נבחן. <span class="r">אתם שופטים את הבוט</span></h2>
-<div class="dm"><div class="tx"><div class="f">בחרתי מושג, והבוט יבחן אותי עליו במשך חמש דקות.</div>
+<div class="dm solo"><div class="tx"><div class="f">בחרתי מושג, והבוט יבחן אותי עליו במשך חמש דקות.</div>
 <div class="f">הקשיבו לבוט ולא לי. האם השאלות שלו טובות? מה הוא החמיץ?</div>
-<div class="f"><b>הייתם נותנים לו לבחון את הסטודנטים שלכם?</b></div></div><div class="tm round" data-min="5"><div class="t">05:00</div><button class="btn" type="button">התחלת השעון</button><div class="back"></div></div></div></section>
+<div class="f"><b>הייתם נותנים לו לבחון את הסטודנטים שלכם?</b></div></div></div></section>
+
+<section class="slide" style="padding:48px 58px 56px"><div class="dm"><div class="tx" style="gap:6px"><h2 style="font-size:118px;margin:0;line-height:1.25">הפסקה</h2><p class="huge">רבע שעה</p><p class="dim" style="font-size:30px;margin-top:16px">אחרי ההפסקה: התנסות על קורס שלכם</p></div><div class="tm round" data-min="15" data-back="חוזרים ב-"><div class="t">15:00</div><button class="btn" type="button">התחלת השעון</button><div class="back"></div></div></div></section>
 
 <section class="slide" style="padding:40px 58px 44px"><h2 style="font-size:50px;margin-bottom:6px">בחרו כיוון אחד, ועבדו על קורס שאתם מלמדים</h2>
-<p style="font-size:28px;margin-bottom:16px">הבינה שואלת ומציעה רעיונות, ואתם <span class="r">מפתחים אחד מהם יחד איתה</span>. 50 דקות, לבד או בזוגות.</p>
+<p style="font-size:28px;margin-bottom:16px">הבינה שואלת ומציעה רעיונות, ואתם <span class="r">מפתחים אחד מהם יחד איתה</span>. 30 דקות, לבד או בזוגות.</p>
 <div class="pr"><div class="gr"><div class="c f"><h4>תוצר משמעותי</h4><p>תכננו פרויקט שבו הסטודנט יוצר משהו שמישהו צריך</p></div><div class="c f"><h4>הערכה עצמית מנומקת</h4><p>כתבו הנחיות לסטודנטים: איך לבנות מחוון, להעריך ולנמק</p></div><div class="c f"><h4>מסע בוויב קודינג</h4><p>בנו אפליקציה שהסטודנט עובר בה מסע, וקבלו סיכום של מה שעשה</p></div><div class="c f"><h4>בוט שבוחן בעל פה</h4><p>כתבו את ההנחיות שהבוט יקבל לפני שיבחן סטודנט</p></div></div>
-<div class="sd"><div class="tm " data-min="50"><div class="t">50:00</div><button class="btn" type="button">התחלת השעון</button><div class="back"></div></div><div class="qr f"><img src="assets/practice-qr-2.png" alt="קוד לסריקה: הנחיות לתרגול"><b>הנחיות לתרגול</b></div></div></div></section>
+<div class="sd"><div class="tm " data-min="30" data-back=""><div class="t">30:00</div><button class="btn" type="button">התחלת השעון</button><div class="back"></div></div><div class="qr f"><img src="assets/practice-qr-2.png" alt="קוד לסריקה: הנחיות לתרגול"><b>הנחיות לתרגול</b></div></div></div></section>
 
 <section class="slide" style="padding:48px 58px 56px"><h2 style="font-size:62px">שיתוף</h2><div class="two">
 <div class="c f"><b>מההתנסות של היום</b><p>מה יצא לכם, ומה <span class="r">הפתיע</span> אתכם?</p></div>
@@ -372,6 +378,19 @@ h2.s2{font-size:48px;margin-bottom:14px}
 
 <section class="slide q"><div class="deco"><div class="deco-s" style="left:110px;bottom:110px"></div><div class="deco-d" style="left:232px;bottom:62px"></div></div><div class="kicker">עד המפגש הבא</div>
 <h2 style="font-size:82px">נסו עם הסטודנטים חלק קטן<br>ממה שפיתחתם היום</h2><p class="huge f" style="font-size:72px">חזרו עם <span class="r">תובנות</span>.</p></section>
+
+<section class="slide" style="padding:40px 58px 44px"><div class="top" style="margin-bottom:10px"><div class="kicker">התנסות נוספת</div></div>
+<h2 style="font-size:50px;margin-bottom:4px">מוטיבציה והערכה: דסי וריאן</h2>
+<p class="dim" style="font-size:25px;margin-bottom:12px" lang="en" dir="ltr">Deci &amp; Ryan · Self-Determination Theory (SDT)</p>
+<div class="ex"><div class="steps">
+<div class="step f" style="padding:18px 24px"><span class="n">1</span><p>שאלו את הבינה מי הם דסי וריאן, ומהי <span class="r">תיאוריית ההכוונה העצמית</span>.</p></div>
+<div class="step f" style="padding:18px 24px"><span class="n">2</span><p>ספרו לה על קורס שאתם מלמדים, ואיך אתם מעריכים בו היום.</p></div>
+<div class="step f" style="padding:18px 24px"><span class="n">3</span><p>בררו איתה איך התיאוריה קשורה להערכה בקורס שלכם, ולמה היא עשויה להיות <span class="r">פתרון</span>.</p></div></div>
+<div class="qr f"><img src="assets/practice-qr-2.png" alt="קוד לסריקה: הנחיות לתרגול"><b>הנחיות לתרגול</b></div></div></section>
+
+<section class="slide" style="padding:48px 58px 56px"><h2 style="font-size:62px">שיתוף</h2><div class="two">
+<div class="c f"><b>על התיאוריה</b><p>מה למדתם מהשיחה <span class="r" style="white-space:nowrap">עם הבינה</span>?</p></div>
+<div class="c b f"><b>על הקורס שלכם</b><p>האם זה עשוי להיות <span class="r">פתרון</span>? למה?</p></div></div></section>
 
 <section class="slide"><div class="end"><div class="tx"><h1>תודה</h1><p class="lead" style="margin-top:10px">תום הגלעדי</p>
 <p class="lead f" style="margin-top:26px">המפגש הבא: יום חמישי, <span class="r">14.1.2027</span></p><div class="logos"><span class="plate"><img src="assets/ono-logo.svg" alt="הקריה האקדמית אונו"></span><span class="plate"><img src="assets/tom-logo.png" alt="תום הגלעדי"></span></div></div>
@@ -432,7 +451,7 @@ h2.s2{font-size:48px;margin-bottom:14px}
     const show=s=>{ T.textContent=String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0'); };
     const reset=()=>{ clearInterval(iv); iv=null; b.classList.remove('done'); show(M*60); B.textContent='התחלת השעון'; K.textContent=''; };
     B.addEventListener('click',()=>{ B.blur(); if(iv||b.classList.contains('done')){ reset(); return; }
-      end=Date.now()+M*60000; B.textContent='איפוס'; const d=new Date(end); if(M>=15) K.textContent='מסיימים ב-'+String(d.getHours()).padStart(2,'0')+':'+String(d.getMinutes()).padStart(2,'0');
+      end=Date.now()+M*60000; B.textContent='איפוס'; const d=new Date(end); if(M>=15) K.textContent=(b.dataset.back||'מסיימים ב-')+String(d.getHours()).padStart(2,'0')+':'+String(d.getMinutes()).padStart(2,'0');
       iv=setInterval(()=>{ const s=Math.max(0,Math.ceil((end-Date.now())/1000)); show(s); if(!s){ clearInterval(iv); iv=null; b.classList.add('done'); } },250); });
     reset(); });
   // hours simulation: plain arithmetic, students x minutes / 60
