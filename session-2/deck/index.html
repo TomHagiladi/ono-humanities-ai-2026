@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>מפגש 2 - ועדת ההוראה, הפקולטה למדעי הרוח והחברה, הקריה האקדמית אונו</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@500;700;900&family=Heebo:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* ================= THEME =================
+   Direction 5, "שילוב מתווך": Ono lime + Tom red, with cream and sage between them.
+   To switch to another direction from the sketches page, replace ONLY this block. */
+:root{
+  --paper:#FBF5E6; --ink:#3F3B36; --muted:#77736B;
+  --band:#B5CC20; --band-ink:#2E2C28;
+  --pop:#AF242A;
+  --card:#E6EADC; --card-line:#C9D0BB; --sage:#B7C2A9; --cream:#FDBF68;
+  --tile:#FFFFFF; --plate:#FFFFFF;
+  --sep:#E9EDE0;                             /* calm sage for separator slides (Tom, 3.12.2026: no lime background) */
+  --fh:'Frank Ruhl Libre',serif; --fb:'Heebo',Arial,sans-serif; --hw:700;
+}
+
+/* ================= LOOK ================= */
+h1{font-family:var(--fh);font-weight:var(--hw);font-size:86px;line-height:1.2;color:var(--ink)}
+h2{font-family:var(--fh);font-weight:var(--hw);font-size:54px;line-height:1.2;margin-bottom:20px;color:var(--ink)}
+p,li{font-size:29px;line-height:1.5;font-weight:400}
+.lead{font-size:33px;line-height:1.45}
+.huge{font-family:var(--fh);font-size:58px;line-height:1.28;font-weight:var(--hw)}
+.dim{color:var(--muted)}
+.r{color:var(--pop);font-weight:700}
+.kicker{align-self:flex-start;background:var(--band);color:var(--band-ink);font-weight:700;font-size:21px;padding:5px 22px;border-radius:30px;margin-bottom:16px}
+.en{direction:ltr;unicode-bidi:isolate}
+.card{background:var(--card);border:2px solid var(--card-line);border-radius:18px;padding:22px 28px}
+.note{background:#fff;border-right:9px solid var(--pop);border-radius:12px;padding:20px 28px;font-size:31px;line-height:1.5;box-shadow:0 3px 12px rgba(0,0,0,.08)}
+.btn{display:inline-block;background:var(--ink);color:#fff;font-family:var(--fb);font-size:28px;font-weight:700;border:0;border-radius:40px;padding:14px 38px;text-decoration:none;cursor:pointer}
+.btn:hover{background:var(--pop)}
+.n{flex:none;width:48px;height:48px;border-radius:50%;background:var(--band);color:var(--band-ink);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:25px}
+
+/* title */
+.slide.title{justify-content:center;padding:130px 80px 50px}
+.t-logos{position:absolute;top:36px;right:56px;left:56px;display:flex;justify-content:space-between;align-items:center}
+.plate{background:var(--plate);border-radius:14px;padding:10px 18px;display:flex;align-items:center;box-shadow:0 2px 8px rgba(0,0,0,.10)}
+.plate img{height:84px;display:block}
+.t-kicker{font-size:31px;color:var(--muted);font-weight:500;margin-bottom:14px;position:relative;z-index:2}
+.title h1{position:relative;z-index:2}
+.title h1 .hl{background:var(--band);color:var(--band-ink);padding:0 18px;border-radius:10px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.t-meta{margin-top:32px;font-size:33px;font-weight:600;position:relative;z-index:2}
+.t-meta span{color:var(--muted);font-weight:400}
+.deco{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+.deco-c{position:absolute;left:-130px;bottom:-190px;width:470px;height:470px;border-radius:50%;background:var(--cream)}
+.deco-s{position:absolute;left:270px;bottom:120px;width:84px;height:84px;border:11px solid var(--sage);transform:rotate(24deg)}
+.deco-d{position:absolute;left:392px;bottom:62px;width:40px;height:40px;background:var(--pop);transform:rotate(-14deg)}
+
+/* self introduction - no portrait of Tom (his ruling, 3.12.2026) */
+.slide.bio{padding:30px 54px 26px}
+.b-head{display:flex;align-items:baseline;gap:22px;margin-bottom:14px}
+.b-name{font-family:var(--fh);font-weight:var(--hw);font-size:60px;line-height:1.1}
+.b-tag{font-size:30px;color:var(--muted)}
+.b-path{flex:1;min-height:0;display:flex;flex-direction:column;justify-content:space-between}
+.b-lane{display:flex;align-items:stretch;gap:26px}
+.lab{flex:0 0 244px;display:flex;align-items:center;justify-content:center;text-align:center;font-family:var(--fh);font-size:31px;font-weight:700;line-height:1.3;border-radius:22px;padding:12px}
+.lab-edu{background:var(--card);border:2px solid var(--card-line)}
+.lab-ai{background:var(--band);color:var(--band-ink)}
+.b-row{flex:1;display:flex;align-items:flex-end;justify-content:space-around;gap:18px}
+.st{display:flex;flex-direction:column;align-items:center;gap:6px}
+.tile{background:var(--tile);border-radius:16px;padding:9px;display:flex;align-items:center;justify-content:center;box-shadow:0 3px 12px rgba(0,0,0,.16);overflow:hidden}
+.tile img{max-width:100%;max-height:100%;object-fit:contain;display:block;border-radius:8px}
+.cap{font-size:25px;font-weight:600;line-height:1.15}
+.b-pivot{display:flex;align-items:center;gap:16px}
+.pv-line{flex:1;height:4px;background:var(--card-line);border-radius:4px}
+.pv-chip{display:flex;align-items:baseline;gap:12px;font-size:24px}
+.pv-chip b{font-family:var(--fh);font-size:38px;font-weight:900;color:var(--pop)}
+
+/* round of introductions */
+.round{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:20px;flex:1;min-height:0;align-content:center}
+.rc{background:#fff;border:2px solid var(--card-line);border-radius:16px;padding:16px 22px;font-size:32px;font-weight:600;display:flex;align-items:center;gap:16px;line-height:1.3}
+.rc.wide{grid-column:1/-1}
+.chips{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:8px;font-size:25px;font-weight:500}
+.chips span{background:var(--card);border-radius:30px;padding:3px 18px}
+.chips em{font-style:normal;color:var(--muted)}
+
+/* three-stage timeline */
+.tl3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;flex:1;min-height:0;align-items:stretch;margin-top:6px}
+.tl3 .stg{background:#fff;border:2px solid var(--card-line);border-radius:18px;padding:24px 26px;display:flex;flex-direction:column}
+.tl3 .yr{font-family:var(--fh);font-size:84px;font-weight:900;color:var(--muted);line-height:1}
+.tl3 h4{font-size:38px;font-weight:800;margin:16px 0 12px;line-height:1.25}
+.tl3 p{font-size:30px;line-height:1.45}
+.tl3 .stg.now{background:var(--band);border-color:var(--band);color:var(--band-ink)}
+.tl3 .stg.now .yr{color:var(--band-ink)}
+
+/* separators with the agenda component */
+.slide.sep{background:var(--sep);color:var(--ink);justify-content:center;padding:60px 90px}
+.slide.sep h2{font-size:70px;color:var(--ink);margin-bottom:8px}
+.slide.sep h2:after{content:"";display:block;width:110px;height:8px;border-radius:4px;background:var(--band);margin-top:16px;margin-bottom:22px}
+.agenda{display:flex;flex-direction:column;gap:12px}
+.agenda .it{display:flex;align-items:center;gap:18px;font-size:34px;opacity:.5}
+.agenda .it.act{opacity:1;font-weight:800}
+.agenda .it.act:after{content:"";width:16px;height:16px;background:var(--pop);transform:rotate(24deg);border-radius:2px;margin-right:6px}
+.agenda .it .num{font-family:var(--fh);font-weight:900;font-size:26px;min-width:40px}
+.sep .deco-c{background:var(--paper);opacity:1}
+.sep .deco-s{border-color:var(--sage);opacity:1}
+.sep-q{margin-top:30px;background:#fff;border-radius:16px;padding:18px 28px;font-size:36px;font-weight:700;align-self:flex-start;position:relative;z-index:2}
+
+/* questions */
+.slide.q{justify-content:center}
+.slide.q h2{font-size:62px;line-height:1.24;margin-bottom:26px}
+.q-chips{display:flex;gap:18px;margin:18px 0 20px}
+.q-chips span{flex:1;background:var(--card);border:2px solid var(--card-line);border-radius:16px;padding:20px;font-size:36px;font-weight:700;text-align:center}
+
+/* two motivations */
+.mot{flex:1;min-height:0;display:flex;gap:40px;align-items:stretch}
+.mot .col{flex:1;display:flex;flex-direction:column;gap:20px}
+.mot .card{flex:1;display:flex;flex-direction:column;justify-content:center}
+.mot .card h4{font-family:var(--fh);font-size:40px;font-weight:var(--hw);margin-bottom:6px}
+.mot .card.alt{background:#fff}
+.mot .say{flex:1.1;display:flex;flex-direction:column;justify-content:center;gap:22px}
+.rule{width:80px;height:6px;background:var(--band);border-radius:3px}
+
+/* the exercise */
+.ex{flex:1;min-height:0;display:flex;gap:30px;align-items:center}
+.ex .steps{flex:1;display:flex;flex-direction:column;gap:16px}
+.ex .step{background:#fff;border:2px solid var(--card-line);border-radius:16px;padding:24px 24px;display:flex;align-items:center;gap:18px}
+.ex .step p{font-size:32px;line-height:1.4}
+.ex .qr{flex:0 0 300px;background:#fff;border-radius:20px;padding:18px;text-align:center;box-shadow:0 3px 14px rgba(0,0,0,.12)}
+.ex .qr img{width:100%;display:block}
+.ex .qr b{display:block;font-size:28px;margin-top:8px}
+
+/* discussion list */
+ul.qs{list-style:none;display:flex;flex-direction:column;gap:18px;flex:1;justify-content:center}
+ul.qs li{background:#fff;border:2px solid var(--card-line);border-radius:16px;padding:20px 26px;font-size:33px;line-height:1.4;display:flex;gap:18px;align-items:center}
+
+/* closing */
+.end{flex:1;min-height:0;display:flex;gap:50px;align-items:center}
+.end .qrbig{flex:0 0 480px;background:#fff;border-radius:24px;padding:22px;box-shadow:0 3px 14px rgba(0,0,0,.12)}
+.end .qrbig img{width:100%;display:block}
+.end .tx{flex:1}
+.end .logos{display:flex;gap:18px;margin-top:30px}
+
+/* ================= MECHANICS - keep ================= */
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;background:#2E2D2A;overflow:hidden;font-family:var(--fb)}
+#stage{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;overflow:hidden}
+/* flex:0 0 1280px is the fix for the deck SHRINKING on narrow windows - do not remove */
+#deck{width:1280px;height:720px;flex:0 0 1280px;position:relative;transform-origin:center center;
+  overflow:hidden;background:var(--paper);box-shadow:0 24px 80px rgba(0,0,0,.55)}
+.slide{position:absolute;inset:0;padding:46px 70px;display:none;flex-direction:column;
+  background:var(--paper);color:var(--ink);overflow:hidden}
+.slide.on{display:flex}
+.split{display:flex;gap:44px;flex:1;min-height:0;align-items:center}
+.split>.tx{flex:1.1;min-width:0}
+.split>.im{flex:1;min-width:0;align-self:stretch;display:flex;align-items:center;justify-content:center}
+.split>.im img{max-width:100%;max-height:100%;object-fit:contain;border-radius:16px;box-shadow:0 4px 18px rgba(0,0,0,.18)}
+.wide-im{flex:1;min-height:0;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.wide-im img{max-width:100%;max-height:100%;object-fit:contain;border-radius:14px}
+.mid{justify-content:center;text-align:center;align-items:center}
+.vidwrap{flex:1;min-height:0;display:flex;align-items:center;justify-content:center}
+.vidwrap video{max-width:100%;max-height:100%;border-radius:10px;background:#000}
+.f{opacity:0;transform:translateY(9px);transition:opacity .3s ease,transform .3s ease}
+.f.vis{opacity:1;transform:none}
+#bar{position:fixed;bottom:0;right:0;height:4px;background:var(--band);transition:width .25s ease;z-index:9}
+#num{position:fixed;bottom:14px;left:20px;color:#8d8b86;font-size:13px;letter-spacing:1px;z-index:9;direction:ltr}
+#help{position:fixed;bottom:14px;right:20px;color:#75736e;font-size:12px;z-index:9}
+
+.btn:focus-visible,.sim input:focus-visible,.src a:focus-visible{outline:4px solid var(--pop);outline-offset:3px}
+/* recap */
+.rec{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;flex:1;min-height:0}
+.rec .c{background:#fff;border:2px solid var(--card-line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.rec .pic{height:318px;flex:none;display:flex;align-items:center;justify-content:center;background:var(--card);overflow:hidden;text-align:center;font-family:var(--fh);font-weight:900;font-size:40px;line-height:1.35;flex-direction:column}
+.rec .pic img{width:100%;height:100%;object-fit:cover}
+.rec .pic s{color:var(--muted);text-decoration-color:var(--pop);text-decoration-thickness:5px}
+.rec .c h4{font-size:32px;font-weight:800;line-height:1.2;padding:20px 20px 6px;white-space:nowrap}
+.rec .c p{font-size:29px;line-height:1.36;padding:0 20px 14px}
+/* quotes */
+.qt{display:grid;grid-template-columns:1fr 1fr;gap:20px;flex:1;min-height:0}
+.qt div{background:#fff;border:2px solid var(--card-line);border-radius:18px;padding:20px 30px;font-family:var(--fh);font-weight:500;font-size:40px;line-height:1.36;text-wrap:balance;display:flex;align-items:center}
+.qt div.last{background:var(--band);border-color:var(--band);color:var(--band-ink);font-weight:700;font-size:41px}
+/* product */
+.sg{display:flex;gap:14px;margin-bottom:16px}
+.sg span{flex:1;background:var(--card);border:2px solid var(--card-line);border-radius:14px;padding:10px 18px;font-size:25px;font-weight:700;line-height:1.3;display:flex;align-items:center;justify-content:center;text-align:center}
+.pd{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;flex:1;min-height:0}
+.pd .c{background:#fff;border:2px solid var(--card-line);border-top:10px solid var(--band);border-radius:18px;padding:18px 24px;display:flex;flex-direction:column}
+.pd .c.real{border-top-color:var(--pop)}
+.pd .w{font-size:24px;font-weight:700;color:var(--muted)}
+.pd h4{font-family:var(--fh);font-size:35px;line-height:1.2;margin:8px 0 14px;white-space:nowrap}
+.pd p{font-size:30px;line-height:1.42}
+/* world table */
+.wt{flex:1;min-height:0;display:flex;flex-direction:column;gap:9px}
+.wt .rw{display:grid;grid-template-columns:270px 1fr 1fr;gap:10px;flex:1 0 auto}
+.wt .hd{flex:none;font-weight:700;font-size:22px;color:var(--muted)}
+.wt .hd span{padding:0 18px}
+.wt .rw>div{background:#fff;border:2px solid var(--card-line);border-radius:13px;padding:6px 18px;font-size:24px;line-height:1.3;display:flex;align-items:center}
+.wt .rw>div.nm{background:var(--card);flex-direction:column;align-items:flex-start;justify-content:center;font-size:20px;color:#5F5B54}
+.wt .nm b{font-family:var(--fh);font-size:29px;color:var(--ink);line-height:1.15}
+/* demo + timer */
+.dm{flex:1;min-height:0;display:flex;gap:40px;align-items:center}
+.dm .tx{flex:1;display:flex;flex-direction:column;gap:20px}
+.dm .tx>div{background:#fff;border:2px solid var(--card-line);border-radius:18px;padding:22px 30px;font-size:33px;line-height:1.38}
+.tm{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;background:var(--card);border:2px solid var(--card-line);cursor:default}
+.tm .t{font-family:var(--fh);font-weight:900;direction:ltr;line-height:1.1;font-variant-numeric:tabular-nums}
+.tm.round{width:380px;height:380px;border-radius:50%;flex:none}
+.tm.round .t{font-size:104px}
+.tm .back{font-size:22px;color:#5F5B54;min-height:32px}
+.tm.done .t{color:var(--pop)}
+/* practice */
+.pr{flex:1;min-height:0;display:flex;gap:28px}
+.pr .gr{flex:1;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.pr .c{background:#fff;border:2px solid var(--card-line);border-radius:18px;padding:16px 24px;display:flex;flex-direction:column;justify-content:center}
+.pr h4{font-family:var(--fh);font-size:35px;line-height:1.2;margin-bottom:6px}
+.pr .c p{font-size:25px;line-height:1.38}
+.pr .sd{flex:0 0 290px;display:flex;flex-direction:column;gap:16px}
+.pr .qr{background:#fff;border-radius:20px;padding:14px;text-align:center;box-shadow:0 3px 14px rgba(0,0,0,.12)}
+.pr .qr img{width:100%;display:block}
+.pr .qr b{font-size:26px}
+.pr .tm{flex:1;border-radius:20px;padding:10px}
+.pr .tm .t{font-size:58px}
+.pr .tm .btn{font-size:22px;padding:8px 24px}
+.pr .tm .back{font-size:19px;min-height:0}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:28px;flex:1;min-height:0;margin-top:8px}
+.two .c{background:#fff;border:2px solid var(--card-line);border-radius:22px;padding:34px 38px;display:flex;flex-direction:column;justify-content:center;gap:16px}
+.two .c.b{background:var(--card)}
+.two .c b{font-size:29px;color:#5F5B54}
+.two .c p{font-family:var(--fh);font-weight:700;font-size:58px;line-height:1.28}
+/* ================= SESSION 2 ================= */
+.calm .f{transition:none}
+.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
+.top .kicker{margin:0}
+.map{display:flex;gap:8px;align-items:center}
+.map i{width:46px;height:14px;border-radius:7px;background:var(--card-line)}
+.map i.on{background:var(--pop);width:74px}
+h2.s2{font-size:48px;margin-bottom:14px}
+/* four directions */
+.dir{flex:1;min-height:0;display:flex;flex-direction:column;gap:11px}
+.dir .rw{display:grid;grid-template-columns:200px 1fr 1fr 1fr;gap:12px;flex:1 0 auto;min-height:0}
+.dir .hd{flex:none;font-weight:700;font-size:23px;color:var(--muted)}
+.dir .hd span{padding:0 18px}
+.dir .rw>div{background:#fff;border:2px solid var(--card-line);border-radius:14px;padding:8px 17px;font-size:22.5px;line-height:1.35;display:flex;align-items:center}
+.dir .rw>div.nm{background:var(--band);border-color:var(--band);color:var(--band-ink);font-family:var(--fh);font-weight:700;font-size:28px;line-height:1.15}
+.dir .rw>div.brk{border-right:8px solid var(--pop)}
+/* self assessment */
+.sa{flex:1;min-height:0;display:flex;gap:30px}
+.sa .stp{flex:0 0 440px;display:flex;flex-direction:column;gap:12px}
+.sa .stp>div{flex:1;background:#fff;border:2px solid var(--card-line);border-radius:16px;padding:10px 20px;display:flex;align-items:center;gap:16px;font-size:26px;line-height:1.32}
+.sa .exm{flex:1;display:flex;flex-direction:column;gap:14px}
+.sa .bx{border-radius:18px;padding:12px 24px;font-size:26px;line-height:1.45}
+.sa .bx b.t{display:block;font-size:22px;color:var(--muted);margin-bottom:4px}
+.sa .weak{background:var(--card);border:2px solid var(--card-line)}
+.sa .good{background:#fff;border:2px solid var(--card-line);border-right:9px solid var(--band);flex:1;display:flex;flex-direction:column;justify-content:center}
+.mk{border-radius:6px;padding:1px 6px;background:linear-gradient(var(--c),var(--c)) right/0% 100% no-repeat;transition:background-size .7s ease}
+.vis .mk,.mk.vis{background-size:100% 100%}
+.mk.f{opacity:1;transform:none}
+.calm .mk{transition:none}
+.k1{--c:#E3EBA6}.k2{--c:#FEDDAF}.k3{--c:#F1CFCF}
+.lg{display:flex;gap:12px;margin-top:12px;font-size:22px;font-weight:700}
+.lg span{padding:2px 14px;border-radius:20px;background:var(--c)}
+.bottom{margin-top:16px;font-size:31px;font-weight:700;font-family:var(--fh)}
+/* journey */
+.jr{display:grid;grid-template-columns:repeat(4,1fr);flex:1;min-height:0;margin-top:6px}
+.jr .stn{position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;padding:0 14px}
+.jr .dot{width:84px;height:84px;border-radius:50%;background:var(--band);color:var(--band-ink);font-family:var(--fh);font-weight:900;font-size:42px;display:flex;align-items:center;justify-content:center;position:relative;z-index:2;border:6px solid var(--paper);box-shadow:0 0 0 3px var(--band)}
+.jr .stn:nth-child(even) .dot{margin-top:62px;margin-bottom:0}
+.jr .stn:nth-child(odd) .dot{margin-bottom:62px}
+.jr h4{font-family:var(--fh);font-size:32px;line-height:1.2;margin:14px 0 10px}
+.jr .iv{background:#fff;border:2px solid var(--card-line);border-radius:16px;padding:14px 16px;font-size:25px;line-height:1.4;width:100%;flex:0 0 150px;display:flex;align-items:center;justify-content:center}
+.jr svg{position:absolute;top:0;left:50%;width:100%;height:150px;overflow:visible;z-index:1}
+.jr path{fill:none;stroke:var(--pop);stroke-width:6;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset .8s ease}
+.jr .vis path{stroke-dashoffset:0}
+.calm .jr path{transition:none}
+.jend{display:flex;align-items:center;justify-content:space-between;gap:26px;margin-top:14px}
+.jend .q1{font-family:var(--fh);font-size:39px;font-weight:700;line-height:1.25}
+/* bot insights */
+.bi{flex:1;min-height:0;display:flex;gap:30px}
+.bi ol{flex:1;list-style:none;display:flex;flex-direction:column;gap:11px}
+.bi ol li{flex:1;background:#fff;border:2px solid var(--card-line);border-radius:14px;padding:6px 20px;display:flex;flex-direction:column;justify-content:center;font-size:21.5px;line-height:1.35;color:var(--muted)}
+.bi ol li b{font-size:27px;color:var(--ink);line-height:1.3}
+.bi sup{font-size:16px;color:var(--pop);font-weight:700;margin-right:3px;line-height:0}
+.sim{flex:0 0 372px;background:var(--card);border:2px solid var(--card-line);border-radius:20px;padding:20px 26px;display:flex;flex-direction:column;justify-content:space-between;cursor:default}
+.sim h4{font-family:var(--fh);font-size:31px;line-height:1.2}
+.sim label{font-size:23px;display:block}
+.sim input{width:100%;accent-color:var(--pop);height:34px;cursor:pointer}
+.sim .big{font-family:var(--fh);font-weight:900;font-size:100px;line-height:1.18;color:var(--pop);text-align:center}
+.sim .un{text-align:center;font-size:25px;font-weight:700}
+.src{margin-top:12px;font-size:17px;color:var(--muted);line-height:1.45}
+.src a{color:var(--ink)}
+</style>
+</head>
+<body>
+<div id="stage"><div id="deck">
+<section class="slide title"><div class="deco"><div class="deco-c"></div><div class="deco-s"></div><div class="deco-d"></div></div><div class="t-logos"><span class="plate"><img src="assets/ono-logo.svg" alt="הקריה האקדמית אונו"></span><span class="plate"><img src="assets/tom-logo.png" alt="תום הגלעדי"></span></div>
+<div class="t-kicker">ועדת ההוראה של הפקולטה למדעי הרוח והחברה</div>
+<h1>הערכה בעידן הבינה המלאכותית:<br><span class="hl">מה אפשר לנסות</span></h1>
+<div class="t-meta">תום הגלעדי <span>· מפגש 2 מתוך 4 · 24.12.2026</span></div></section>
+
+<section class="slide" style="padding:44px 58px 46px"><h2>במפגש הקודם</h2><div class="rec">
+<div class="c f"><div class="pic"><img src="assets/emma-he.jpg" alt="אמה, דמות של בינה מלאכותית, על מסך של טלפון"></div><h4>ארבע שנים</h4><p>של בינה מלאכותית, עד אמה והסוכנים</p></div>
+<div class="c f"><div class="pic"><img src="assets/students.jpg" alt="שני סטודנטים באולם: אחד משועמם ומנותק, אחד מרותק"></div><h4>שני סטודנטים</h4><p>אותו כלי, שתי מוטיבציות</p></div>
+<div class="c f"><div class="pic"><s>משעמם</s><span>מה מעניין בזה?</span></div><h4>הנושא המשעמם</h4><p>איך מתעורר עניין</p></div>
+<div class="c f"><div class="pic" style="background:var(--band)"><span>הערכה?</span><span>הוראה?</span></div><h4>והוויכוח</h4><p>האם הפתרון להערכה נמצא <span class="r">בהוראה</span>?</p></div>
+</div></section>
+
+<section class="slide" style="padding:44px 58px 46px"><h2>מה אמרתם</h2><div class="qt">
+<div class="f">"אנחנו מתנגשים בקיר בחלק הפדגוגי, של ההערכה."</div>
+<div class="f">"המיומנות הכי חשובה שאני רוצה שהוא יקבל, זה לדעת ללמוד לבד."</div>
+<div class="f">"אם אני לא רוצה לשתף פעולה, אז המשימה לא מחייבת אותי."</div>
+<div class="last f">"זה אופק נפלא, ועכשיו אנחנו נחזור למציאות, ואנחנו צריכים כלים."</div></div></section>
+
+<section class="slide" style="padding:44px 58px 46px"><h2 style="margin-bottom:6px">מי ניסה עם הסטודנטים?</h2>
+<p class="dim" style="font-size:28px;margin-bottom:16px">תזכורת: מציאת עניין בכל נושא</p>
+<div class="ex" style="flex:none"><div class="steps">
+<div class="step f" style="padding:15px 24px"><span class="n">1</span><p>ביקשתם מהבינה עשרה נושאים אזוטריים, בלי קשר ביניהם.</p></div>
+<div class="step f" style="padding:15px 24px"><span class="n">2</span><p>בחרתם את הנושא הכי <span class="r">משעמם</span>.</p></div>
+<div class="step f" style="padding:15px 24px"><span class="n">3</span><p>שאלתם מה מעניין בו, ואילו שאלות אפשר לשאול עליו.</p></div></div></div>
+<p class="f" style="font-size:28px;margin:16px 0 0">ובסיבוב השני: אותו דבר, עם הנושאים של הקורס שלכם.</p>
+<div class="f" style="flex:1;display:flex;align-items:center;justify-content:space-between;gap:30px"><p class="huge" style="font-size:47px">הרצתם את זה עם סטודנטים?<br>מה הדבר האחד <span class="r">שהפתיע</span>?</p><a class="btn" style="font-size:23px;background:transparent;color:var(--ink);border:2px solid var(--ink)" href="https://tomhagiladi.github.io/ono-humanities-ai-2026/explore.html" target="_blank" rel="noopener">ההנחיות מהמפגש הקודם</a></div></section>
+
+<section class="slide" style="padding:30px 54px 40px"><h2 class="s2" style="margin-bottom:8px">ארבעה כיוונים, ואף פתרון קסם</h2><div class="dir"><div class="rw hd"><span></span><span>מה זה אומר</span><span>מה זה פותר</span><span>איפה זה נשבר</span></div><div class="rw f"><div class="nm"><span>תוצר<br>משמעותי</span></div><div>הסטודנט יוצר דבר מדויק, נכון ובעל ערך אמיתי, בעבודה רבה עם הבינה</div><div>בלי ידע וחשיבה משלו הוא לא היה מגיע לזה. השאלה "השתמשת בבינה?" מתייתרת</div><div class="brk">כשהבינה לבדה כבר עושה את זה טוב ממומחה. האתגר נגמר</div></div><div class="rw f"><div class="nm"><span>הערכה עצמית מנומקת</span></div><div>הסטודנט בונה מחוון לעבודה שלו, מעריך אותה ומנמק כל ציון</div><div>האחריות להערכה עוברת אליו. גם אם נעזר בבינה, הנימוקים צריכים לשכנע אותי</div><div class="brk">כשהבינה יצרה את העבודה, בנתה את המחוון והעריכה את עצמה</div></div><div class="rw f"><div class="nm"><span>מסע הערכה בוויב קודינג</span></div><div>אפליקציה שהמרצה בונה בשיחה עם הבינה, והסטודנט פועל בתוכה</div><div>חוויה שלא הייתה אפשרית בלי הטכנולוגיה, ומה שקורה בה מגיע אליי</div><div class="brk">כשיצא מבחן רגיל, רק על מסך</div></div><div class="rw f"><div class="nm"><span>בחינה בעל פה עם בוט</span></div><div>הסטודנט משוחח עם בוט, לפי הנחיות שהמרצה כתב</div><div>הסטודנט מגן במילים על הידע, אז הוא חייב להחזיק בו. ואפשר לבחון מאות ואלפים</div><div class="brk">אצל מי שלא נוח לו במדיום הזה. גם מבחן בכתב לא נוח לכולם</div></div></div></section>
+
+<section class="slide" data-zoom="25" style="padding:34px 58px 34px"><div class="top"><div class="kicker">תוצר משמעותי</div><div class="map" aria-label="כיוון 1 מתוך 4"><i class="on"></i><i></i><i></i><i></i></div></div>
+<h2 class="s2">מישהו באמת צריך את זה</h2>
+<div class="sg"><span class="f">יש מי שצריך אותו</span><span class="f">אפשר לבדוק אם הוא מדויק ונכון</span><span class="f">בלי ידע ומאמץ לא מגיעים אליו, גם עם בינה</span></div>
+<div class="pd">
+<div class="c f"><span class="w">חינוך מיוחד</span><h4>אפליקציה לתחילת היום</h4><p>עוזרת לתלמיד להתארגן בבוקר, בהתאמה לקושי שלו.</p></div>
+<div class="c f"><span class="w">חינוך וחברה</span><h4>תוכנית לנוער בשכונה</h4><p>שכונה אמיתית, צורך אמיתי, ומציגים אותה למחלקת הנוער ברשות.</p></div>
+<div class="c real f"><span class="w">מהשטח: סמינר הקיבוצים</span><h4>כלי להערכת שפה</h4><p>סטודנטיות בונות אותו ומעבירות לתלמידים בכיתות א'-ג'.</p></div></div>
+<div class="bottom f" style="font-size:35px">הבינה לבדה כבר עושה את זה טוב ממומחה? <span class="r">מחפשים את האתגר הבא.</span></div></section>
+
+<section class="slide" data-zoom="45" style="padding:34px 58px 30px"><div class="top"><div class="kicker">הערכה עצמית מנומקת</div><div class="map" aria-label="כיוון 2 מתוך 4"><i></i><i class="on"></i><i></i><i></i></div></div>
+<h2 class="s2">הסטודנט מעריך, ואני מעריך את ההערכה</h2>
+<div class="sa"><div class="stp">
+<div class="f"><span class="n">1</span><span>עושה את העבודה. עדיף <b>תוצר משמעותי</b></span></div>
+<div class="f"><span class="n">2</span><span>בונה <b>מחוון משלו</b>. לכל סטודנט מחוון אחר</span></div>
+<div class="f"><span class="n">3</span><span>נותן ציון בכל סעיף, <b>ומנמק</b></span></div>
+<div class="f"><span class="n">4</span><span>מתייחס גם ל<b>עבודה עם הבינה</b>, בדרך שלו</span></div></div>
+<div class="exm"><div class="bx weak f"><b class="t">תוכנית לנוער בשכונה. הסעיף: זיהוי הצורך</b>"נתתי לעצמי 95. בדקתי לעומק, והצורך ברור וחשוב מאוד."</div>
+<div class="bx good f"><div>"נתתי לעצמי 80. חשבתי שחסר מקום להיפגש. <span class="mk k1 f">ראיינתי שמונה בני נוער, ושישה אמרו: יש מקום, אבל אין אוטובוס חזרה בערב.</span> <span class="mk k2 f">החלפתי מועדון בהסעה.</span> <span class="mk k3 f">הורדתי 20 נקודות, כי לא דיברתי עם מי שכבר הפסיק להגיע."</span></div>
+<div class="lg f"><span class="k1">מה בדקתי</span><span class="k2">מה שיניתי</span><span class="k3">מה חסר</span></div></div><div class="bx weak f"><b class="t">ובסעיף העבודה עם הבינה</b>"היא הציעה מועדון. אחרי הראיונות דחיתי את ההצעה שלה."</div></div></div>
+<div class="bottom f">איזו הערכה <span class="r">שכנעה אתכם</span>?</div></section>
+
+<section class="slide" data-zoom="65" style="padding:34px 58px 30px"><div class="top"><div class="kicker">מסע הערכה בוויב קודינג</div><div class="map" aria-label="כיוון 3 מתוך 4"><i></i><i></i><i class="on"></i><i></i></div></div>
+<h2 class="s2" style="margin-bottom:6px">לא מבחן על מסך, מסע</h2><p class="dim" style="font-size:26px">המסע שבניתי למקצועות הבריאות באונו: מה כל תחנה מזמנת לסטודנט?</p>
+<div class="jr"><div class="stn f"><div class="dot">1</div><h4>מפגש עם מושג</h4><div class="iv">לבנות הבנה בשיחה, ולנסח מה עוד לא ברור</div></div><div class="stn f"><svg viewBox="0 0 285 150" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M285 42 C205 42 85 104 0 104"/></svg><div class="dot">2</div><h4>שיחה בזוגות</h4><div class="iv">להסביר בקול, מחוץ למסך, ולשמוע פרשנות אחרת</div></div><div class="stn f"><svg viewBox="0 0 285 150" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M285 104 C205 104 85 42 0 42"/></svg><div class="dot">3</div><h4>ניתוח תרחיש</h4><div class="iv">לקרוא מצב אמיתי בעזרת הידע</div></div><div class="stn f"><svg viewBox="0 0 285 150" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M285 42 C205 42 85 104 0 104"/></svg><div class="dot">4</div><h4>תוצר אישי</h4><div class="iv">להכניס ניסיון, שיפוט ודילמה משלי</div></div></div>
+<div class="jend f"><div class="q1">יצא המבחן הרגיל, רק דיגיטלי? <span class="r">חושבים מחדש.</span></div><a class="btn" href="https://tomhagiladi.github.io/zpd-learning-journey/" target="_blank" rel="noopener">למסע החי</a></div></section>
+
+<section class="slide" data-zoom="85" style="padding:30px 58px 26px"><div class="top" style="margin-bottom:8px"><div class="kicker">בחינה בעל פה</div><div class="map" aria-label="כיוון 4 מתוך 4"><i></i><i></i><i></i><i class="on"></i></div></div>
+<h2 class="s2" style="margin-bottom:6px">מי כבר עושה את זה, עם בוחן אנושי?</h2>
+<div class="wt"><div class="rw hd"><span></span><span>מה עושים</span><span>מה למדו</span></div><div class="rw f"><div class="nm"><b>פילוסופיה</b>ויליאמס, ארצות הברית</div><div>הסטודנט מגן על עבודת הסיום, 45 דקות</div><div>14 סטודנטים, 11 שעות של מרצה</div></div><div class="rw f"><div class="nm"><b>כתיבה</b>סידני, אוסטרליה</div><div>הסטודנט מציע את המאמר שלו ל"עורך"</div><div>690 סטודנטים בשבועיים, עם צוות מתרגלים</div></div><div class="rw f"><div class="nm"><b>הכשרת מורים</b>דבלין, אירלנד</div><div>שיחה מקצועית ב"חדר מורים", 90% מהציון</div><div>78% אמרו שזה מכין לעבודה, רק 35% נהנו</div></div><div class="rw f"><div class="nm"><b>מתמטיקה</b>בריטניה</div><div>עשר דקות ליד הלוח</div><div>כל המרואיינים דיברו על לחץ, וכולם על הבנה</div></div><div class="rw f"><div class="nm"><b>הנדסה</b>סן דייגו, ארצות הברית</div><div>רבע שעה לכל סטודנט, 560 סטודנטים</div><div>88% מהבחינות העבירו מתרגלים</div></div></div>
+<div class="bottom f" style="font-size:31px;margin-top:12px">מה חוזר: יותר לחץ, הכנה אחרת, ו<span class="r">מישהו שצריך לשבת שם</span>.</div>
+<div class="src" style="margin-top:6px"><b>מקורות:</b> <a href="https://sfstandard.com/2026/11/22/oral-exams-ai-college-essays/" target="_blank" rel="noopener">קרוז, 2026</a> &nbsp;·&nbsp; <a href="https://educational-innovation.sydney.edu.au/teaching@sydney/interactive-oral-assessment-in-practice/" target="_blank" rel="noopener">אוניברסיטת סידני</a> &nbsp;·&nbsp; <a href="https://doras.dcu.ie/30854/" target="_blank" rel="noopener">וורד ועמיתים, 2024</a> &nbsp;·&nbsp; <a href="https://ueaeprints.uea.ac.uk/id/eprint/50251/" target="_blank" rel="noopener">יאנונה וסימפסון, 2015</a> &nbsp;·&nbsp; דלסון ועמיתים, 2022</div></section>
+
+<section class="slide"  style="padding:34px 58px 26px"><div class="top"><div class="kicker">בחינה בעל פה עם בוט</div><div class="map" aria-label="כיוון 4 מתוך 4"><i></i><i></i><i></i><i class="on"></i></div></div>
+<h2 class="s2">מי שכבר ניסה, מה למד?</h2>
+<div class="bi"><ol><li class="f"><b>השיחה חושפת פער שהעבודה מסתירה</b><span>עבודה טובה לא ניבאה שיחה טובה<sup>2</sup></span></li><li class="f"><b>רוב הסטודנטים אמרו: זה בדק מה אני באמת מבין</b><span>70% במחזור הראשון, 66% בשני<sup>1</sup></span></li><li class="f"><b>זה מלחיץ יותר ממבחן כתוב, אבל אפשר לשפר</b><span>83% במחזור הראשון, 63% בשני<sup>1</sup></span></li><li class="f"><b>הבוט צריך אילוף</b><span>שאל כמה שאלות יחד, ולא סבל שתיקה<sup>1</sup></span></li><li class="f"><b>בסוף צריך אדם</b><span>כל חמשת הערעורים על הבוט התקבלו<sup>2</sup>. בקלוג הבוט שאל, והמרצה נתן ציון<sup>3</sup></span></li></ol>
+<div class="sim"><h4>וכשבן אדם בוחן, כמה זמן זה לוקח?</h4>
+<label for="st"><b id="stv"></b> סטודנטים<input id="st" type="range" min="10" max="1000" step="10" value="250"></label>
+<label for="mn"><b id="mnv"></b> דקות לבחינה<input id="mn" type="range" min="5" max="45" step="5" value="15"></label>
+<div><div class="big" id="hrs"></div><div class="un">שעות של מרצה</div></div><div class="un" id="wk" style="font-weight:400;font-size:22px"></div></div></div>
+<div class="src"><b>מקורות:</b> 1. <a href="https://arxiv.org/abs/2603.18221" target="_blank" rel="noopener">אוניברסיטת ניו יורק, 2026</a>, 73 סטודנטים &nbsp;·&nbsp; 2. <a href="https://arxiv.org/abs/2611.26836" target="_blank" rel="noopener">אוניברסיטת בר אילן, 2026</a>, 247 סטודנטים, לפני שיפוט &nbsp;·&nbsp; 3. <a href="https://www.toughtongueai.com/blog/kellogg-ai-oral-exam" target="_blank" rel="noopener">קלוג</a>, כ-65 סטודנטים, דיווח של ספק הבוט</div></section>
+
+<section class="slide" style="padding:34px 58px 46px"><div class="top"><div class="kicker">בחינה בעל פה עם בוט</div><div class="map" aria-label="כיוון 4 מתוך 4"><i></i><i></i><i></i><i class="on"></i></div></div>
+<h2 style="font-size:60px">אני נבחן. <span class="r">אתם שופטים את הבוט</span></h2>
+<div class="dm"><div class="tx"><div class="f">בחרתי מושג. הבוט יבחן אותי עליו, חמש דקות.</div>
+<div class="f">הקשיבו לבוט, לא לי: האם השאלות טובות? מה הוא פספס?</div>
+<div class="f"><b>הייתם נותנים לו לבחון את הסטודנטים שלכם?</b></div></div><div class="tm round" data-min="5"><div class="t">05:00</div><button class="btn" type="button">התחלת השעון</button><div class="back"></div></div></div></section>
+
+<section class="slide" style="padding:40px 58px 44px"><h2 style="font-size:50px;margin-bottom:6px">בחרו כיוון, ועבדו על קורס שלכם</h2>
+<p style="font-size:28px;margin-bottom:16px">הבינה מראיינת אתכם, מציעה כיוונים, ואתם <span class="r">מפתחים יחד</span>. 50 דקות, לבד או בזוג.</p>
+<div class="pr"><div class="gr"><div class="c f"><h4>תוצר משמעותי</h4><p>פרויקט יישומי, בתנאים של העולם האמיתי</p></div><div class="c f"><h4>הערכה עצמית מנומקת</h4><p>הנחיות לסטודנטים: איך בונים מחוון, מעריכים ומנמקים</p></div><div class="c f"><h4>מסע בוויב קודינג</h4><p>אפליקציה שהסטודנט פועל בה, והדרך שלו מגיעה אליכם</p></div><div class="c f"><h4>בוט שבוחן בעל פה</h4><p>ההנחיות שהבוט מקבל לפני שהוא פוגש סטודנט</p></div></div>
+<div class="sd"><div class="tm " data-min="50"><div class="t">50:00</div><button class="btn" type="button">התחלת השעון</button><div class="back"></div></div><div class="qr f"><img src="assets/practice-qr-2.png" alt="קוד לסריקה: הנחיות לתרגול"><b>הנחיות לתרגול</b></div></div></div></section>
+
+<section class="slide" style="padding:48px 58px 56px"><h2 style="font-size:62px">שיתוף</h2><div class="two">
+<div class="c f"><b>מההתנסות של היום</b><p>מה יצא לכם, ומה <span class="r">הפתיע</span>?</p></div>
+<div class="c b f"><b>בלי קשר למפגשים שלנו</b><p>מה כבר ניסיתם בעצמכם, <span class="r" style="white-space:nowrap">ומה עבד</span>?</p></div></div></section>
+
+<section class="slide q"><div class="deco"><div class="deco-s" style="left:110px;bottom:110px"></div><div class="deco-d" style="left:232px;bottom:62px"></div></div><div class="kicker">עד המפגש הבא</div>
+<h2 style="font-size:82px">נסו עם הסטודנטים<br>חלק קטן ממה שפיתחתם</h2><p class="huge f" style="font-size:72px">חזרו עם <span class="r">תובנות</span>.</p></section>
+
+<section class="slide"><div class="end"><div class="tx"><h1>תודה</h1><p class="lead" style="margin-top:10px">תום הגלעדי</p>
+<p class="lead f" style="margin-top:26px">המפגש הבא: יום חמישי, <span class="r">14.1.2027</span></p><div class="logos"><span class="plate"><img src="assets/ono-logo.svg" alt="הקריה האקדמית אונו"></span><span class="plate"><img src="assets/tom-logo.png" alt="תום הגלעדי"></span></div></div>
+<div class="qrbig"><img src="assets/linktree-qr.png" alt="קוד לסריקה: הקישורים של תום הגלעדי"></div></div></section>
+</div></div>
+<div id="bar"></div><div id="num"></div>
+<div id="help">חץ שמאלה: קדימה · חץ ימינה: אחורה · F: מסך מלא</div>
+<script>
+(function(){
+  const deck=document.getElementById('deck'), slides=[...deck.querySelectorAll('.slide')];
+  const bar=document.getElementById('bar'), num=document.getElementById('num');
+  let si=0, fi=0, lockHash=false;
+  // motion runs unless the viewer asked for less; the presenter's link carries ?motion
+  const calm=matchMedia('(prefers-reduced-motion: reduce)').matches && !location.search.includes('motion');
+  if(calm) document.documentElement.classList.add('calm');
+  function zoomIn(){ const s=slides[si], y=s.dataset.zoom; if(!y||calm||!s.animate) return;
+    s.animate([{transformOrigin:'50% '+y+'%',transform:'scale(.9,.16)',opacity:0},{transformOrigin:'50% '+y+'%',transform:'none',opacity:1}],{duration:520,easing:'cubic-bezier(.2,.75,.25,1)'}); }
+  function frags(){ return [...slides[si].querySelectorAll('.f')]; }
+  function render(){
+    slides.forEach((s,i)=>s.classList.toggle('on', i===si));
+    frags().forEach((f,i)=>f.classList.toggle('vis', i<fi));
+    bar.style.width=((si+1)/slides.length*100)+'%';
+    num.textContent=(si+1)+' / '+slides.length;
+    lockHash=true; location.hash=(si+1); setTimeout(()=>{lockHash=false;},0);
+    deck.querySelectorAll('video').forEach(v=>{ if(!v.closest('.slide').classList.contains('on')) v.pause(); });
+  }
+  function next(){
+    const v=slides[si].querySelector('video');                 // video: first advance plays it
+    if(v && !v.dataset.played){ v.dataset.played='1'; v.play(); return; }
+    if(fi<frags().length){ fi++; } else if(si<slides.length-1){ si++; fi=0; render(); zoomIn(); return; }
+    render();
+  }
+  function prev(){ if(fi>0){ fi--; } else if(si>0){ si--; fi=frags().length; } render(); }
+  function goto(n){ si=Math.max(0,Math.min(slides.length-1,n)); fi=frags().length; render(); }
+  // Hebrew deck reads right-to-left: LEFT = forward, RIGHT = back (Tom, 3.10.2026)
+  document.addEventListener('keydown', e=>{
+    if(e.target.tagName==='VIDEO' || e.target.isContentEditable) return;
+    switch(e.key){
+      case 'ArrowLeft': case 'PageDown': case ' ': case 'Enter': e.preventDefault(); next(); break;
+      case 'ArrowRight': case 'PageUp': case 'Backspace': e.preventDefault(); prev(); break;
+      case 'ArrowDown': e.preventDefault(); goto(si+1); break;
+      case 'ArrowUp': e.preventDefault(); goto(si-1); break;
+      case 'Home': e.preventDefault(); goto(0); break;
+      case 'End': e.preventDefault(); goto(slides.length-1); break;
+      case 'f': case 'F': document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen(); break;
+    }
+  });
+  // clicks on the video, a link, a button or the live list never advance the slide
+  deck.addEventListener('click', e=>{ if(e.target.closest('video,a,button,input,label,.sim,.tm,[contenteditable]')) return; next(); });
+  addEventListener('hashchange', ()=>{ if(lockHash) return; const n=parseInt(location.hash.slice(1)); if(n>=1&&n<=slides.length&&n-1!==si){ si=n-1; fi=0; render(); } });
+  function fit(){ deck.style.transform='scale('+Math.min(innerWidth/1280, innerHeight/720)+')'; }
+  addEventListener('resize', fit); fit();
+  const start=parseInt(location.hash.slice(1)); if(start>=1&&start<=slides.length){ si=start-1; }
+  render();
+
+  // timers: start on click only, never advance the slide
+  document.querySelectorAll('.tm').forEach(b=>{ let end=0,iv=null; const T=b.querySelector('.t'),B=b.querySelector('.btn'),K=b.querySelector('.back'),M=+b.dataset.min;
+    const show=s=>{ T.textContent=String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0'); };
+    const reset=()=>{ clearInterval(iv); iv=null; b.classList.remove('done'); show(M*60); B.textContent='התחלת השעון'; K.textContent=''; };
+    B.addEventListener('click',()=>{ B.blur(); if(iv||b.classList.contains('done')){ reset(); return; }
+      end=Date.now()+M*60000; B.textContent='איפוס'; const d=new Date(end); if(M>=15) K.textContent='מסיימים ב-'+String(d.getHours()).padStart(2,'0')+':'+String(d.getMinutes()).padStart(2,'0');
+      iv=setInterval(()=>{ const s=Math.max(0,Math.ceil((end-Date.now())/1000)); show(s); if(!s){ clearInterval(iv); iv=null; b.classList.add('done'); } },250); });
+    reset(); });
+  // hours simulation: plain arithmetic, students x minutes / 60
+  const sl=document.getElementById('st'), mn=document.getElementById('mn');
+  if(sl){ const f=n=>n.toLocaleString('he-IL');
+    const upd=()=>{ const h=Math.round(sl.value*mn.value/60);
+      document.getElementById('stv').textContent=f(+sl.value); document.getElementById('mnv').textContent=mn.value;
+      document.getElementById('hrs').textContent=f(h); document.getElementById('wk').textContent=h>=40?('בערך '+f(Math.round(h/40))+(Math.round(h/40)===1?' שבוע עבודה מלא':' שבועות עבודה מלאים')).replace('בערך 1 שבוע','בערך שבוע').replace('בערך 2 שבועות','בערך שבועיים').replace('שבועיים עבודה מלאים','שבועיים של עבודה מלאה'):'פחות משבוע עבודה'; };
+    [sl,mn].forEach(i=>{ i.addEventListener('input',upd); i.addEventListener('change',()=>i.blur()); }); upd(); }
+})();
+</script>
+</body>
+</html>
